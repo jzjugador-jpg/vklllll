@@ -1,0 +1,1405 @@
+<!--META
+titulo: Sesión 7 · Repaso unidad 3 (Cuida tu salud) — gusta para una, gustan para muchas
+tema: repaso completo unidad 3: comida y bebida (como, bebo, preparo, cocino), me/te/le gusta(n), descripción (pelo, ojos), saludos, edad, tener hambre/sed; preguntas con imanes
+nivel: A1
+edad: 13-15
+duracion: 50
+personaje: Nico y Lucía (personajes animados que reaccionan)
+serie: Examen de unidad del colegio (7) · versión autónoma
+mecanicas: platos de gusta/gustan, puente de preguntas, el plato de Nico, ¿quién es? (lectura y descripción), carrera de verbos, entrevista a Lucía, globo del examen online, relámpago con vidas, presentación escrita, registro, informe para Claude y resumen descargable
+tarea_pdf: no
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practica sola/o · Unidad 3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1E1B4B; --soft:#5B5A86; --line:#E4E2F5; --white:#fff;
+  --vio:#6C3BFF; --pink:#FF3D7F; --orange:#FF8A00; --yellow:#FFD23F; --teal:#00C2A8; --blue:#2D8CFF; --green:#18B66A; --red:#F0384A;
+  --vio-s:#EEE8FF; --pink-s:#FFE6EF; --orange-s:#FFF0DD; --teal-s:#DDF8F3; --blue-s:#E3EFFF; --green-s:#E2F7EC; --red-s:#FFE5E8;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);font-size:clamp(17px,1.5vw,21px);line-height:1.45;display:flex;flex-direction:column;background:#F6F4FF}
+h1,h2,h3,.f{font-family:'Fredoka',system-ui,sans-serif}
+button{font-family:'Fredoka',system-ui,sans-serif;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 20px;background:var(--ink);color:#fff;flex-wrap:wrap}
+.bar .ttl{font-family:'Fredoka';font-weight:600;font-size:18px}
+.bar .ttl span{color:var(--yellow)}
+.clock{display:flex;align-items:center;gap:8px;font-family:'Fredoka';font-weight:600}
+.clock .t{font-size:22px;font-variant-numeric:tabular-nums}
+.btn{border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:14px;padding:8px 16px;font-size:16px;font-weight:600;transition:transform .1s,box-shadow .15s}
+.btn:hover{box-shadow:0 4px 0 var(--line)}.btn:active{transform:translateY(2px)}
+.btn.go{background:var(--vio);border-color:var(--vio);color:#fff;box-shadow:0 4px 0 #4A23C9}
+.btn.ok{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 4px 0 #0E8A4E}
+.btn.bad{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 4px 0 #B81E2E}
+.btn.y{background:var(--yellow);border-color:var(--yellow);box-shadow:0 4px 0 #D9A900}
+.btn.lg{font-size:clamp(17px,1.6vw,21px);padding:11px 22px}
+.bar .btn{padding:5px 12px;font-size:15px}
+
+main{flex:1;overflow:auto;position:relative}
+.slide{display:none;min-height:100%;padding:clamp(18px,3vw,34px) clamp(16px,4vw,48px) 80px;position:relative;overflow:hidden}
+.slide.on{display:block;animation:slideIn .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes slideIn{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.slide[data-bg="vio"]{background:linear-gradient(135deg,#F1EBFF,#FFE9F3)}
+.slide[data-bg="sky"]{background:linear-gradient(180deg,#DDF0FF,#F4FBFF)}
+.slide[data-bg="sun"]{background:linear-gradient(135deg,#FFF4D6,#FFE3EC)}
+.slide[data-bg="mint"]{background:linear-gradient(135deg,#DDFBF3,#E8F0FF)}
+.slide[data-bg="pink"]{background:linear-gradient(135deg,#FFE3EE,#FFF3DC)}
+.wrap{max-width:1180px;margin:0 auto;position:relative}
+.kicker{display:inline-block;font-family:'Fredoka';font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+h1{font-size:clamp(30px,4.2vw,54px);line-height:1.05;margin:0 0 12px;font-weight:700}
+h1 .hl{background:linear-gradient(transparent 60%,var(--yellow) 60%)}
+.lead{font-size:clamp(18px,1.8vw,23px);color:var(--soft);max-width:900px;margin:0 0 12px}
+.card{background:#fff;border-radius:22px;padding:18px 22px;box-shadow:0 6px 0 rgba(30,27,75,.08),0 10px 30px rgba(30,27,75,.06);margin:12px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.count{font-family:'Fredoka';font-weight:600;color:var(--soft);font-size:15px;letter-spacing:.06em}
+.q{color:var(--blue);font-weight:800}.a{color:var(--orange);font-weight:800}
+.okc{color:var(--green);font-weight:800}.no{color:var(--red);text-decoration:line-through}
+.big{font-size:clamp(22px,2.6vw,34px);line-height:1.3;font-weight:800}
+.huge{font-family:'Fredoka';font-weight:700;font-size:clamp(28px,3.8vw,48px);line-height:1.15}
+.reveal{display:none;color:var(--orange);font-weight:800;font-size:clamp(19px,2vw,26px)}
+.reveal.on{display:block;animation:pop .35s}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 20px;background:#fff;border-top:2px solid var(--line)}
+.dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.dots i{width:11px;height:11px;border-radius:50%;background:var(--line);display:block;transition:all .3s}
+.dots i.on{background:var(--vio);transform:scale(1.35)}.dots i.seen{background:#B9A8FF}
+
+/* registro */
+.marks{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.mk{border:2px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:14px;font-weight:700;color:var(--soft)}
+.mk.okb{border-color:#BDEBD3;color:var(--green)}.mk.nob{border-color:#FFC9CF;color:var(--red)}
+.mk.on.okb{background:var(--green);color:#fff}.mk.on.nob{background:var(--red);color:#fff}
+.mk:disabled{opacity:.45}
+.marks .lbl{font-family:'Fredoka';font-size:12px;letter-spacing:.08em;color:var(--soft);text-transform:uppercase}
+.notebtn{position:fixed;left:16px;bottom:74px;z-index:30;border-radius:999px;background:var(--yellow);color:var(--ink);border:none;padding:10px 16px;font-weight:700;box-shadow:0 4px 0 #D9A900}
+.notebox{position:fixed;left:16px;bottom:126px;z-index:30;background:#fff;border-radius:16px;padding:12px;width:min(92vw,360px);box-shadow:0 10px 30px rgba(0,0,0,.18);display:none}
+.notebox.on{display:block;animation:pop .25s}
+.notebox input{width:100%;font-family:'Nunito';font-size:17px;padding:8px;border:2px solid var(--line);border-radius:10px}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 18px;border-radius:999px;font-family:'Fredoka';font-weight:600;opacity:0;transition:opacity .2s;z-index:40;pointer-events:none}
+.toast.on{opacity:1}
+@keyframes pop{0%{transform:scale(.8);opacity:0}60%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+
+/* ================= PERSONAJE ================= */
+.nico{position:relative;width:var(--w,190px);display:inline-block}
+.nico svg{width:100%;height:auto;overflow:visible;display:block}
+.nico svg *{transform-box:fill-box}
+.nico .all{transform-origin:50% 100%;animation:breathe 3.2s ease-in-out infinite}
+@keyframes breathe{50%{transform:translateY(1.5px) scaleY(.99)}}
+.nico .lid{transform-origin:50% 0;transform:scaleY(0);animation:blink 4.2s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}
+.nico .pupil{animation:look 6s ease-in-out infinite}
+@keyframes look{0%,40%,100%{transform:translateX(0)}50%,70%{transform:translateX(2px)}80%{transform:translateX(-2px)}}
+.nico .armL{transform-origin:70% 6%;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.nico .armR{transform-origin:30% 6%;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+.nico .head{transform-origin:50% 90%;transition:transform .35s}
+.nico .m,.nico .eh,.nico .tear,.nico .sweat,.nico .fx,.nico .acc{display:none}
+.nico .m-neutral{display:inline}
+.nico .tint{opacity:0;transition:opacity .4s}
+.nico .cheek{opacity:.0;transition:opacity .3s}
+/* feliz */
+.nico.happy .all{animation:jump .55s cubic-bezier(.3,.7,.4,1) 2}
+@keyframes jump{0%{transform:translateY(0) scale(1,1)}20%{transform:translateY(0) scale(1.08,.9)}55%{transform:translateY(-34px) scale(.95,1.06)}85%{transform:translateY(0) scale(1.06,.94)}100%{transform:none}}
+.nico.happy .armL{transform:rotate(150deg)}.nico.happy .armR{transform:rotate(-150deg)}
+.nico.happy .m-neutral{display:none}.nico.happy .m-smile{display:inline}
+.nico.happy .eye{display:none}.nico.happy .eh{display:inline}
+.nico.happy .cheek{opacity:.7}
+.nico.happy .fx-spark{display:inline}
+/* triste */
+.nico.sad .head{transform:rotate(8deg) translateY(4px)}
+.nico.sad .all{animation:slump .5s forwards}
+@keyframes slump{to{transform:translateY(5px) scaleY(.97)}}
+.nico.sad .armL{transform:rotate(8deg)}.nico.sad .armR{transform:rotate(-8deg)}
+.nico.sad .m-neutral{display:none}.nico.sad .m-frown{display:inline}
+.nico.sad .tear{display:inline;animation:tear 1s ease-in infinite}
+@keyframes tear{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(22px);opacity:0}}
+.nico.sad .brow{transform:rotate(-12deg)}
+/* mojado */
+.nico.wet .m-neutral{display:none}.nico.wet .m-frown{display:inline}
+.nico.wet .fx-cloud,.nico.wet .fx-drip{display:inline}
+.nico.wet .head{transform:translateY(3px)}
+.nico.wet .hair{filter:brightness(.7)}
+.nico.wet .tint{opacity:.18;fill:#2D8CFF}
+/* frío */
+.nico.cold .all{animation:shiver .12s linear infinite}
+@keyframes shiver{25%{transform:translateX(-2.5px)}75%{transform:translateX(2.5px)}}
+.nico.cold .m-neutral{display:none}.nico.cold .m-teeth{display:inline}
+.nico.cold .tint{opacity:.38;fill:#7FB3FF}
+.nico.cold .fx-ice{display:inline}
+.nico.cold .armL{transform:rotate(-38deg)}.nico.cold .armR{transform:rotate(38deg)}
+/* calor */
+.nico.hot .tint{opacity:.34;fill:#FF5A3C}
+.nico.hot .m-neutral{display:none}.nico.hot .m-o{display:inline}
+.nico.hot .sweat{display:inline;animation:tear 1.1s ease-in infinite}
+.nico.hot .fx-heat{display:inline}
+.nico.hot .all{animation:wobble 1.4s ease-in-out infinite}
+@keyframes wobble{50%{transform:skewX(2deg) translateY(2px)}}
+/* viento */
+.nico.blown .all{animation:blown 1s ease-in-out infinite}
+@keyframes blown{0%,100%{transform:rotate(-8deg) translateX(-6px)}50%{transform:rotate(-14deg) translateX(-12px)}}
+.nico.blown .fx-wind{display:inline}
+.nico.blown .m-neutral{display:none}.nico.blown .m-o{display:inline}
+.nico.blown .hair{transform:skewX(-14deg)}
+/* susto */
+.nico.scared .all{animation:shake .4s 3}
+.nico.scared .m-neutral{display:none}.nico.scared .m-o{display:inline}
+.nico.scared .fx-zap{display:inline;animation:zap .9s steps(1) 2}
+@keyframes zap{0%,40%{opacity:1}20%,60%,100%{opacity:0}}
+.nico.scared .brow{transform:translateY(-4px)}
+.nico.scared .armL{transform:rotate(60deg)}.nico.scared .armR{transform:rotate(-60deg)}
+/* confundido */
+.nico.confused .head{transform:rotate(-10deg)}
+.nico.confused .fx-q{display:inline;animation:qbob 1s ease-in-out infinite}
+@keyframes qbob{50%{transform:translateY(-6px)}}
+.nico.confused .m-neutral{display:none}.nico.confused .m-wavy{display:inline}
+.nico.confused .armR{transform:rotate(-120deg)}
+/* amor (Lucía contenta) */
+.nico.love .fx-hearts{display:inline}
+.nico.love .m-neutral{display:none}.nico.love .m-smile{display:inline}
+.nico.love .eye{display:none}.nico.love .eh{display:inline}.nico.love .cheek{opacity:.8}
+.fx-hearts path{animation:float 1.6s ease-out infinite}
+.fx-hearts path:nth-child(2){animation-delay:.5s}.fx-hearts path:nth-child(3){animation-delay:1s}
+@keyframes float{0%{transform:translateY(0) scale(.6);opacity:0}30%{opacity:1}100%{transform:translateY(-40px) scale(1.1);opacity:0}}
+.fx-spark *{animation:spark .8s ease-out infinite;transform-origin:50% 50%}
+.fx-spark *:nth-child(2){animation-delay:.25s}.fx-spark *:nth-child(3){animation-delay:.5s}.fx-spark *:nth-child(4){animation-delay:.15s}
+@keyframes spark{0%{transform:scale(0) rotate(0);opacity:0}50%{transform:scale(1.2) rotate(90deg);opacity:1}100%{transform:scale(0) rotate(180deg);opacity:0}}
+.fx-cloud .drop{animation:rdrop .7s linear infinite}
+@keyframes rdrop{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+.fx-drip line{animation:rdrop 1s linear infinite}
+.fx-heat path{animation:heatup 1.2s ease-in-out infinite}
+@keyframes leafx{from{transform:translateX(-40px) rotate(0)}to{transform:translateX(600px) rotate(720deg)}}
+@keyframes heatup{0%{transform:translateY(6px);opacity:0}50%{opacity:1}100%{transform:translateY(-12px);opacity:0}}
+.fx-wind path{stroke-dasharray:40 80;animation:gust 1s linear infinite}
+@keyframes gust{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+.fx-ice text{animation:spark 1.6s ease-in-out infinite}
+/* accesorios persistentes */
+.nico.w-umbrella .acc-umbrella,.nico.w-glasses .acc-glasses,.nico.w-scarf .acc-scarf,.nico.w-beanie .acc-beanie,.nico.w-cap .acc-cap,.nico.w-ice .acc-ice{display:inline;animation:pop .45s}
+.nico.w-umbrella .armR{transform:rotate(-160deg)}
+.nico.w-umbrella.wet .fx-cloud{display:inline}.nico.w-umbrella .fx-drip{display:none!important}
+.nico .bubble{position:absolute;left:62%;top:-6%;background:#fff;border-radius:18px;padding:8px 14px;font-weight:800;font-size:clamp(15px,1.5vw,19px);box-shadow:0 4px 14px rgba(0,0,0,.12);white-space:nowrap;opacity:0;transform:scale(.6);transition:all .25s;pointer-events:none;z-index:3;max-width:320px;white-space:normal;width:max-content}
+.nico .bubble.on{opacity:1;transform:scale(1)}
+.nico .bubble:after{content:"";position:absolute;left:14px;bottom:-10px;border:8px solid transparent;border-top-color:#fff}
+
+/* ================= escenas ================= */
+.stage{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 rgba(30,27,75,.10)}
+.hud{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pill{background:#fff;border-radius:999px;padding:6px 14px;font-family:'Fredoka';font-weight:600;box-shadow:0 3px 0 var(--line)}
+
+/* imanes */
+.magnets{display:flex;gap:28px;flex-wrap:wrap;align-items:center;justify-content:center;min-height:140px;margin:10px 0}
+.mag{font-family:'Fredoka';font-weight:700;font-size:clamp(24px,3vw,40px);padding:14px 22px;border-radius:18px;color:#fff;position:relative;box-shadow:0 6px 0 rgba(0,0,0,.15)}
+.mag.w{background:var(--blue)}.mag.v{background:var(--orange)}.mag.p{background:var(--green)}
+.mag.w:after,.mag.v:before{content:"";position:absolute;top:50%;width:14px;height:24px;transform:translateY(-50%);border-radius:4px}
+.mag.w:after{right:-8px;background:repeating-linear-gradient(#F0384A 0 12px,#ccc 12px 24px)}
+.mag.v:before{left:-8px;background:repeating-linear-gradient(#ccc 0 12px,#2D8CFF 12px 24px)}
+.mag-row{display:flex;align-items:center;gap:0;justify-content:center;flex-wrap:wrap}
+.mag-row .mag.w{animation:magL 1.2s cubic-bezier(.5,0,.3,1.5) both}
+.mag-row .mag.v{animation:magR 1.2s cubic-bezier(.5,0,.3,1.5) both}
+.mag-row .mag.p{margin-left:18px;animation:pop .6s 1.1s both}
+@keyframes magL{0%{transform:translateX(-120px)}60%{transform:translateX(6px)}100%{transform:none}}
+@keyframes magR{0%{transform:translateX(120px)}60%{transform:translateX(-6px)}100%{transform:none}}
+.clack{font-family:'Fredoka';color:var(--pink);font-weight:700;font-size:22px;animation:pop .4s 1s both;margin:0 8px}
+.intruder{display:inline-block;animation:repel 2.4s ease-in-out infinite}
+@keyframes repel{0%,30%{transform:translateY(-34px);opacity:1}45%{transform:translateY(-6px)}55%{transform:translateY(-60px) rotate(-14deg);opacity:.6}100%{transform:translateY(-34px);opacity:1}}
+
+/* fichas */
+.slots{display:flex;flex-wrap:wrap;gap:10px;min-height:74px;padding:12px;border-radius:18px;background:rgba(255,255,255,.85);border:3px dashed #C9C2F2;margin:10px 0}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.tile{font-family:'Fredoka';font-weight:700;font-size:clamp(20px,2.4vw,30px);padding:8px 16px;border-radius:14px;border:none;color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.18);transition:transform .15s}
+.tile:hover{transform:translateY(-3px)}
+.tile.w{background:var(--blue)}.tile.v{background:var(--orange)}.tile.p{background:var(--green)}
+.tile.used{visibility:hidden}.tile.badt{animation:shake .45s}
+.tile.empty{width:76px;height:52px;background:transparent;border:3px dashed #C9C2F2;box-shadow:none}
+.fb{font-family:'Fredoka';font-weight:600;font-size:clamp(19px,2.2vw,27px);min-height:1.4em;margin:6px 0}
+
+/* puente */
+#bridge{height:300px;background:linear-gradient(180deg,#8FD3FF 0%,#C9ECFF 55%,#3BA3E0 55%,#1F7FC0 100%)}
+#bridge .cliff{position:absolute;bottom:0;width:13%;height:58%;background:linear-gradient(180deg,#6BD17E,#3E9E52 18%,#8B5A2B 18%,#6E4220);border-radius:0 0 0 0}
+#bridge .cliff.l{left:0;border-top-right-radius:18px}#bridge .cliff.r{right:0;border-top-left-radius:18px}
+#bridge .plank{position:absolute;top:41%;height:16px;width:8.6%;background:#C7893F;border:3px solid #7A4A16;border-radius:5px;opacity:.18;transition:all .4s cubic-bezier(.3,1.5,.5,1)}
+#bridge .plank.on{opacity:1;transform:translateY(0)}
+#bridge .plank.crack{animation:crack .8s forwards}
+@keyframes crack{0%{opacity:1}30%{transform:rotate(12deg)}100%{transform:translateY(160px) rotate(60deg);opacity:0}}
+#bridge .rope{position:absolute;top:37%;left:13%;right:13%;height:3px;background:#7A4A16;opacity:.5}
+.wave{position:absolute;left:-10%;width:120%;height:20px;bottom:30%;background:radial-gradient(circle at 10px -4px,transparent 12px,rgba(255,255,255,.55) 13px) repeat-x;background-size:28px 20px;animation:wave 3s linear infinite}
+.wave.b{bottom:12%;animation-duration:4.5s;opacity:.6}
+@keyframes wave{to{transform:translateX(28px)}}
+#bridge .actor{position:absolute;bottom:42%;transition:left .9s cubic-bezier(.4,0,.2,1);--w:110px;transform:translateX(-50%)}
+#bridge .actor.fall{animation:fall 1.4s cubic-bezier(.5,0,.8,.6) forwards}
+@keyframes fall{0%{transform:translateX(-50%)}20%{transform:translateX(-50%) translateY(-24px) rotate(-10deg)}100%{transform:translateX(-50%) translateY(200px) rotate(-40deg);opacity:.0}}
+.splash{position:absolute;bottom:30%;width:120px;height:80px;transform:translateX(-50%);pointer-events:none}
+.splash i{position:absolute;bottom:0;left:50%;width:12px;height:12px;border-radius:50%;background:#fff;animation:spl .9s ease-out forwards}
+@keyframes spl{to{transform:translate(var(--dx),var(--dy));opacity:0}}
+.treasure{position:absolute;right:3%;bottom:58%;font-size:52px;animation:qbob 1.4s infinite}
+.flagwin{animation:pop .5s}
+
+/* clima */
+#wx{height:360px;display:flex;align-items:flex-end;justify-content:center;transition:background .6s}
+#wx .sky{position:absolute;inset:0}
+#wx .ground{position:absolute;left:0;right:0;bottom:0;height:22%;transition:background .6s}
+#wx .actor{position:relative;--w:170px;margin-bottom:6%;z-index:2}
+.wx-sun{position:absolute;right:8%;top:10%;width:110px;height:110px;border-radius:50%;background:radial-gradient(#FFE66B,#FFB800);box-shadow:0 0 0 14px rgba(255,214,63,.35),0 0 0 30px rgba(255,214,63,.18);animation:sunp 2s ease-in-out infinite}
+@keyframes sunp{50%{box-shadow:0 0 0 20px rgba(255,214,63,.35),0 0 0 44px rgba(255,214,63,.12)}}
+.wx-cloud{position:absolute;width:160px;height:60px;background:#fff;border-radius:60px;animation:cdrift 8s ease-in-out infinite}
+.wx-cloud:before,.wx-cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}
+.wx-cloud:before{width:70px;height:70px;top:-34px;left:24px}.wx-cloud:after{width:90px;height:90px;top:-46px;left:62px}
+.wx-cloud.dark{background:#7D8AA0}
+@keyframes cdrift{50%{transform:translateX(30px)}}
+.wx-rain i{position:absolute;top:-20px;width:3px;height:18px;background:rgba(40,110,200,.75);border-radius:2px;animation:rain .7s linear infinite}
+@keyframes rain{to{transform:translateY(420px)}}
+.wx-snow i{position:absolute;top:-20px;font-style:normal;color:#fff;text-shadow:0 0 3px #7fb3ff;font-size:20px;animation:snow 4s linear infinite}
+@keyframes snow{0%{transform:translate(0,0)}50%{transform:translate(20px,200px)}100%{transform:translate(-10px,420px)}}
+.wx-wind i{position:absolute;height:4px;width:120px;border-radius:4px;background:rgba(255,255,255,.85);animation:windl 1.4s linear infinite}
+@keyframes windl{from{transform:translateX(-200px)}to{transform:translateX(1200px)}}
+.wx-bolt{position:absolute;left:30%;top:18%;font-size:90px;animation:zap 2.2s steps(1) infinite}
+.wx-flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.wx-flash.on{animation:flash .6s 2}
+@keyframes flash{0%,100%{opacity:0}30%{opacity:.85}}
+.wx-heat i{position:absolute;bottom:22%;width:4px;height:60px;border-radius:4px;background:linear-gradient(transparent,rgba(255,90,60,.5),transparent);animation:heatup 1.6s ease-in-out infinite}
+.wx-opts{display:grid;gap:12px}
+.opt{border:3px solid var(--line);background:#fff;border-radius:18px;padding:14px 18px;font-size:clamp(20px,2.2vw,28px);font-weight:800;text-align:left;color:var(--ink);transition:transform .12s}
+.opt:hover{transform:translateX(4px)}
+.opt.right{border-color:var(--green);background:var(--green-s);color:#0E7A44;animation:pop .4s}
+.opt.wrong{border-color:var(--red);background:var(--red-s);color:var(--red);animation:shake .45s}
+
+/* escalera */
+#stairs{height:380px;background:linear-gradient(180deg,#FFE5F1,#FFF6DF)}
+#stairs .step{position:absolute;height:24px;width:12%;background:var(--vio);border-radius:8px;color:#fff;font-family:'Fredoka';font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 0 #4A23C9}
+#stairs .step.done{background:var(--green);box-shadow:0 5px 0 #0E8A4E}
+#stairs .actor{position:absolute;--w:84px;transition:left .7s cubic-bezier(.3,1.3,.5,1),bottom .7s cubic-bezier(.3,1.3,.5,1);transform:translateX(-50%)}
+#stairs .actor.slip{animation:slip .7s}
+@keyframes slip{30%{transform:translateX(-50%) rotate(-25deg)}60%{transform:translateX(-50%) rotate(15deg)}}
+#stairs .cake{position:absolute;right:4%;top:4%;font-size:48px;animation:qbob 1.6s infinite}
+.mbig{font-family:'Fredoka';font-weight:700;font-size:clamp(26px,3.4vw,44px)}
+
+/* carrera */
+#race{height:300px;background:linear-gradient(180deg,#BFE9FF 0%,#E8F8FF 40%,#7FD38B 40%,#5CBF6B 100%)}
+#race .lane{position:absolute;left:4%;right:4%;height:56px;background:#55606E;border-radius:12px;box-shadow:inset 0 0 0 3px #3B4450}
+#race .lane:after{content:"";position:absolute;left:0;right:0;top:50%;border-top:4px dashed rgba(255,255,255,.7)}
+#race .finish{position:absolute;right:6%;top:40%;bottom:4%;width:18px;background:repeating-conic-gradient(#000 0 25%,#fff 0 50%) 0 0/18px 18px;border-radius:4px}
+#race .rider{position:absolute;transition:left .8s cubic-bezier(.4,0,.2,1);transform:translateX(-50%);width:120px}
+#race .rider.boost{animation:boostR .6s}
+@keyframes boostR{50%{transform:translateX(-40%) scale(1.06)}}
+#race .rider.flat{animation:flatR .8s}
+@keyframes flatR{20%{transform:translateX(-50%) rotate(-8deg)}40%{transform:translateX(-50%) rotate(6deg)}60%{transform:translateX(-50%) rotate(-4deg)}}
+#race .wheel{animation:spinw .5s linear infinite;transform-origin:center;transform-box:fill-box}
+@keyframes spinw{to{transform:rotate(360deg)}}
+#race .rider.stop .wheel{animation-play-state:paused}
+.puff{position:absolute;font-size:28px;animation:puff .8s ease-out forwards}
+@keyframes puff{to{transform:translate(-30px,-30px) scale(1.6);opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.chip{border-radius:14px;padding:8px 16px;font-family:'Fredoka';font-weight:700;font-size:clamp(19px,2.2vw,28px);color:#fff}
+.chip.p{background:var(--blue)}.chip.v{background:var(--orange)}.chip.o{background:var(--green)}.chip.t{background:var(--pink)}
+.plus{font-size:24px;color:var(--soft);font-weight:900}
+
+/* entrevista */
+.interview{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:center}
+@media (max-width:820px){.interview{grid-template-columns:1fr}}
+.interview .actor{--w:220px;margin:0 auto}
+.find{display:flex;gap:16px;align-items:center}
+.find .ico{font-size:64px;animation:qbob 2s infinite}
+.profile{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:6px 14px;font-size:16px;font-weight:700}
+.profile span{color:var(--soft)}.profile span.got{color:var(--green)}
+
+/* globo */
+.fillwrap{display:grid;grid-template-columns:1fr 240px;gap:20px;align-items:start}
+@media (max-width:900px){.fillwrap{grid-template-columns:1fr}}
+#balloon{position:sticky;top:12px;height:520px;background:linear-gradient(180deg,#6C3BFF 0%,#B98CFF 35%,#FFD9EC 75%,#FFF3DC 100%)}
+#balloon .bal{position:absolute;left:50%;transform:translateX(-50%);bottom:4%;width:150px;transition:bottom 1.4s cubic-bezier(.3,1.2,.5,1)}
+#balloon .bal svg{width:100%;height:auto;overflow:visible;animation:sway 3s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sway{50%{transform:rotate(3deg)}}
+#balloon .cl{position:absolute;width:90px;height:34px;background:#fff;border-radius:40px;opacity:.85;animation:cdrift 7s ease-in-out infinite}
+#balloon .alt{position:absolute;left:10px;top:10px;color:#fff;font-family:'Fredoka';font-weight:700}
+.fill{display:grid;gap:9px;counter-reset:f}
+.fill .line{background:#fff;border-radius:14px;padding:9px 14px;font-size:clamp(17px,1.7vw,22px);display:flex;flex-wrap:wrap;align-items:center;gap:8px;box-shadow:0 3px 0 var(--line);font-weight:700}
+.fill .line:before{counter-increment:f;content:counter(f);font-family:'Fredoka';color:var(--vio);width:24px}
+.fill input{font-family:'Nunito';font-weight:800;font-size:inherit;border:none;border-bottom:3px solid var(--soft);background:transparent;width:7.5em;padding:2px 4px;color:var(--ink)}
+.fill input.ok{border-color:var(--green);color:#0E7A44;background:var(--green-s)}
+.fill input.no{border-color:var(--red);color:var(--red);background:var(--red-s)}
+.fill input.almost{border-color:var(--orange);background:var(--orange-s)}
+.fill .hint{color:var(--soft);font-size:.8em;font-weight:600}.fill .msg{color:var(--orange);font-size:.85em}
+
+/* relámpago con vidas */
+.lives{font-size:30px;letter-spacing:4px}
+.lives .lost{filter:grayscale(1);opacity:.3;transition:all .4s}
+.flash-grid{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:center}
+@media (max-width:820px){.flash-grid{grid-template-columns:1fr}}
+.flash-grid .actor{--w:200px;margin:0 auto}
+.unit{display:inline-block;font-family:'Fredoka';font-weight:600;font-size:13px;letter-spacing:.08em;padding:3px 10px;border-radius:999px;margin-right:6px;color:#fff}
+.pace{height:8px;background:#fff;border-radius:6px;overflow:hidden;max-width:520px;margin:12px 0}
+.pace i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--vio))}
+.coin{position:absolute;font-size:34px;animation:coin 1s ease-out forwards;pointer-events:none}
+@keyframes coin{to{transform:translateY(-90px);opacity:0}}
+
+/* postal */
+.postal{display:grid;grid-template-columns:1fr 220px;gap:18px;background:#fff;border-radius:22px;padding:18px;box-shadow:0 8px 0 rgba(30,27,75,.08);border:3px solid var(--line)}
+@media (max-width:820px){.postal{grid-template-columns:1fr}}
+.postal textarea{width:100%;min-height:220px;font-family:'Nunito';font-weight:700;font-size:clamp(18px,1.8vw,22px);line-height:1.6;border:none;background:repeating-linear-gradient(transparent 0 34px,#E4E2F5 34px 36px);resize:vertical;padding:4px}
+.stamp{border:4px dashed var(--pink);border-radius:12px;padding:10px;text-align:center}
+.req{display:grid;gap:4px;font-size:15px;font-weight:700}
+.req span{color:var(--soft)}.req span.done{color:var(--green)}
+.req span:before{content:"○ "}.req span.done:before{content:"● "}
+.analysis div{padding:8px 12px;border-radius:12px;margin:6px 0;font-weight:700}
+.analysis .good{background:var(--green-s)}.analysis .err{background:var(--red-s)}
+
+/* cierre */
+.areas{display:grid;gap:8px}
+.area{display:grid;grid-template-columns:minmax(180px,330px) 1fr 70px;gap:12px;align-items:center;font-size:16px;font-weight:700}
+.area .barw{height:18px;background:#fff;border-radius:999px;overflow:hidden;display:flex;box-shadow:inset 0 0 0 2px var(--line)}
+.area .barw i{display:block;height:100%;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.area .barw i.g{background:var(--green)}.area .barw i.r{background:var(--red)}
+.area .num{font-family:'Fredoka';text-align:right}
+.levels{display:flex;gap:6px;flex-wrap:wrap}.levels button.on{background:var(--vio);color:#fff;border-color:var(--vio)}
+#report{width:100%;min-height:200px;font-family:ui-monospace,Menlo,monospace;font-size:13px;line-height:1.45;border-radius:12px;border:2px solid var(--line);padding:10px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.confetti i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:cf 1.8s cubic-bezier(.3,.6,.6,1) forwards}
+@keyframes cf{to{transform:translateY(105vh) rotate(720deg)}}
+
+
+/* ===== modo autónomo ===== */
+.notebtn,.notebox{display:none!important}
+.howto{background:#fff;border-left:6px solid var(--vio);border-radius:12px;padding:8px 14px;margin:0 0 12px;font-weight:700;font-size:clamp(16px,1.6vw,19px);max-width:900px}
+.l1{display:none;color:#8A5A00;font-style:italic;font-weight:700}
+body.help .l1{display:block}
+.mic{background:#fff;border-radius:18px;padding:12px 14px;margin-top:10px;box-shadow:0 4px 0 var(--line);text-align:center}
+.mic .heard{color:var(--soft);min-height:1.3em;margin:6px 0;font-weight:700}
+.mic .verdict{font-family:'Fredoka';font-weight:700;font-size:clamp(18px,2vw,24px);min-height:1.3em}
+.mic.compact{padding:6px 10px;margin-top:4px}.mic.compact .btn{padding:5px 12px;font-size:15px}
+.rec{background:var(--red)!important;border-color:var(--red)!important;color:#fff!important;animation:recp 1s infinite}
+@keyframes recp{50%{box-shadow:0 0 0 10px rgba(240,56,74,.25)}}
+.selfmode .tchr{display:none!important}
+/* bloques U3 */
+.blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.blk{background:#fff;border-radius:22px;padding:16px;box-shadow:0 6px 0 rgba(30,27,75,.08);animation:pop .5s both}
+.blk .ic{font-size:46px;line-height:1}.blk h3{margin:6px 0 4px;font-size:22px}.blk p{margin:0;font-weight:700;color:var(--soft);font-size:16px}
+/* platos gusta / gustan */
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:760px){.plates{grid-template-columns:1fr}}
+.plate{background:#fff;border-radius:26px;padding:16px;text-align:center;box-shadow:0 6px 0 rgba(30,27,75,.08)}
+.dish{width:200px;height:110px;margin:6px auto;border-radius:50%;background:radial-gradient(#fff 50%,#E9E6FA 52%,#fff 62%,#DCD7F5 64%);display:flex;align-items:center;justify-content:center;gap:4px;font-size:44px}
+.dish span{animation:dropin .6s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes dropin{from{transform:translateY(-80px) scale(.6);opacity:0}to{transform:none;opacity:1}}
+.gsent{font-size:clamp(22px,2.6vw,32px);font-weight:900}
+.gsent .g1{color:var(--blue)}.gsent .g2{color:var(--pink)}
+.who{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.who button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* el plato de Nico */
+#dine{height:360px;background:linear-gradient(180deg,#FFE7C7 0%,#FFF5E6 60%,#C98B4A 60%,#A86E34 100%)}
+#dine .actor{position:absolute;left:50%;bottom:30%;transform:translateX(-50%);--w:170px}
+#dine .table{position:absolute;left:8%;right:8%;bottom:14%;height:20%;background:#fff;border-radius:18px;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+#dine .bigplate{position:absolute;left:50%;bottom:20%;transform:translateX(-50%);width:200px;height:56px;border-radius:50%;background:radial-gradient(#fff 50%,#E9E6FA 52%,#fff 62%,#DCD7F5 64%);display:flex;align-items:center;justify-content:center;font-size:36px;z-index:3}
+#dine .bigplate span{animation:dropin .6s cubic-bezier(.3,1.5,.5,1) both}
+#dine .lamp{position:absolute;left:20%;top:0;width:4px;height:40px;background:#1E1B4B}
+#dine .lamp:after{content:"";position:absolute;left:-30px;top:40px;width:64px;height:30px;border-radius:32px 32px 6px 6px;background:var(--orange)}
+.ask{font-family:'Fredoka';font-weight:700;font-size:clamp(22px,2.6vw,32px)}
+.ask .food{font-size:1.4em}
+/* ¿quién es? */
+.lineup{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:760px){.lineup{grid-template-columns:repeat(2,1fr)}}
+.person{background:#fff;border-radius:22px;padding:8px 6px 10px;text-align:center;border:4px solid transparent;cursor:pointer;transition:transform .15s,border-color .2s;box-shadow:0 6px 0 rgba(30,27,75,.08)}
+.person:hover{transform:translateY(-4px)}
+.person .nico{--w:130px}
+.person .pn{font-family:'Fredoka';font-weight:700;font-size:20px}
+.person.pick{border-color:var(--yellow);animation:qbob 1s ease-in-out infinite}
+.person.right{border-color:var(--green)}.person.wrong{border-color:var(--red);animation:shake .45s}
+.desc{font-size:clamp(20px,2.2vw,28px);font-weight:800}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="ttl">Unidad 3 · <span>Practica tú solo</span> · repaso para el examen</div>
+  <div class="clock">
+    <span class="t" id="clock">00:00</span><span style="opacity:.6;font-size:14px">/ 50:00</span>
+    <button class="btn" id="helpBtn" aria-pressed="false">🇬🇧 English help</button><button class="btn" id="clockBtn">Pausa</button><button class="btn" id="clockReset" aria-label="Reiniciar reloj">↺</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1 CALENTAMIENTO -->
+<section class="slide on" data-bg="vio" data-min="0–4" data-name="Calentamiento">
+ <div class="wrap">
+  <span class="kicker">Calentamiento · 0–4 min</span>
+  <h1>Hola, soy <span class="hl">Nico</span>. Hoy entreno contigo.</h1>
+  <div class="grid2" style="grid-template-columns:220px 1fr;align-items:center">
+    <div style="text-align:center"><div class="nico actor" id="nWarm" style="--w:200px"></div></div>
+    <div>
+      <div class="card" style="padding:12px 18px">
+        <label class="f" style="font-size:18px">¿Cómo te llamas? <input id="sName" placeholder="Me llamo…" style="font-family:'Nunito';font-weight:800;font-size:18px;padding:6px 10px;border:2px solid var(--line);border-radius:10px;margin-left:6px"></label>
+      </div>
+      <p class="lead">Pulsa 🎙️ y responde en voz alta. Si aciertas, Nico salta. Si no… se pone triste.</p><div class="row" style="margin:6px 0 10px"><button class="btn" id="testMic">🎙️ Probar micrófono</button><span id="micStatus" style="font-weight:700;color:var(--soft)"></span></div>
+      <ol id="recList" style="font-size:clamp(18px,1.9vw,23px);font-weight:700;padding-left:1.2em;margin:0"></ol>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- 2 EVIDENCIA -->
+<section class="slide" data-bg="mint" data-min="4–6" data-name="La unidad 3 en cuatro bloques">
+ <div class="wrap">
+  <span class="kicker">El mapa del examen · 4–6 min</span>
+  <h1>La unidad 3 en cuatro bloques. Hoy, <span class="hl">todos</span>.</h1>
+  <div class="grid2" style="grid-template-columns:1fr 200px;align-items:center">
+    <div class="blocks" id="blocks"></div>
+    <div style="text-align:center"><div class="nico actor" id="nEvid" style="--w:180px"></div></div>
+  </div>
+  <p class="lead" style="margin-top:12px">Ya los has visto: el espejo (sesión 3) y los imanes (sesión 6) sirven para los cuatro. Hoy añadimos lo que falta: <b>gusta</b> o <b>gustan</b>.</p>
+ </div>
+</section>
+
+<!-- 3 IMANES -->
+<section class="slide" data-bg="sun" data-min="6–10" data-name="Regla: gusta / gustan">
+ <div class="wrap">
+  <span class="kicker">La regla de hoy · 6–10 min</span>
+  <h1><span class="hl">Gusta</span> para una cosa. <span class="hl">Gustan</span> para muchas.</h1>
+  <p class="lead">Mira el plato: el verbo cuenta lo que hay en el plato, no a la persona.</p>
+  <div class="plates">
+    <div class="plate"><div class="count">UNA COSA</div><div class="dish" id="dish1"></div><div class="gsent" id="gs1"></div></div>
+    <div class="plate"><div class="count">MUCHAS COSAS</div><div class="dish" id="dish2"></div><div class="gsent" id="gs2"></div></div>
+  </div>
+  <div class="who" id="who"></div>
+  <div class="row" style="justify-content:center;margin-top:12px"><button class="btn lg go" id="gNext">Otro plato →</button></div>
+  <div class="card big" style="text-align:center;margin-top:14px">a mí → <span class="q">me</span> · a ti → <span class="q">te</span> · a él / a ella / a Nico → <span class="q">le</span><br><span style="font-size:.7em">El “no” va delante: <span class="okc">No me gustan los frijoles.</span></span></div>
+ </div>
+</section>
+
+<!-- 4 PUENTE -->
+<section class="slide" data-bg="sky" data-min="10–17" data-name="El puente de las preguntas">
+ <div class="wrap">
+  <span class="kicker">Juego 1 · 10–17 min</span>
+  <h1>Cada pregunta bien hecha es una tabla del puente.</h1>
+  <div class="hud"><span class="pill" id="brInfo"></span><span class="pill">Ojo: hay <b>una pieza trampa</b> que sobra</span></div>
+  <div class="stage" id="bridge" style="margin:10px 0"></div>
+  <div class="card" style="padding:12px 18px">
+    <div class="row"><span class="count">RESPUESTA:</span><span class="a big" id="brAns"></span></div>
+    <div class="slots" id="brSlots"></div>
+    <div class="tiles" id="brTiles"></div>
+    <div class="row"><button class="btn lg go" id="brCheck">Comprobar</button><button class="btn lg" id="brReset">Borrar</button></div>
+    <div class="fb" id="brFb"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 5 PARAGUAS -->
+<section class="slide" data-bg="sun" data-min="17–22" data-name="El plato de Nico">
+ <div class="wrap">
+  <span class="kicker">Juego 2 · 17–22 min</span>
+  <h1>Dale de comer a Nico.</h1>
+  <p class="lead">Di la frase correcta y tócala. Si aciertas, Nico come feliz. Si fallas… ¡le toca un jalapeño!</p>
+  <div class="grid2" style="grid-template-columns:minmax(300px,1.1fr) 1fr;align-items:center">
+    <div class="stage" id="dine"></div>
+    <div>
+      <div class="count" id="dnCount"></div>
+      <div class="ask" id="dnPrompt" style="margin:6px 0 12px"></div>
+      <div class="wx-opts" id="dnOpts"></div>
+      <div class="fb" id="dnFb"></div>
+      <button class="btn lg go" id="dnNext">Siguiente →</button>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- 6 ESCALERA -->
+<section class="slide" data-bg="pink" data-min="22–27" data-name="¿Quién es?">
+ <div class="wrap">
+  <span class="kicker">Juego 3 · 22–27 min</span>
+  <h1>¿Quién es? Lee, mira… y describe.</h1>
+  <div class="hud"><span class="pill" id="qeMode"></span><span class="pill" id="qeCount"></span></div>
+  <div class="card" style="margin:10px 0"><div class="desc" id="qeDesc"></div><div class="reveal" id="qeModel"></div>
+    <div class="row" id="qeTeacher" style="margin-top:10px;display:none">
+      <button class="btn" id="qeShow">Ver modelo</button>
+      <button class="btn lg ok" id="qeOk">✓ Lo describió bien</button>
+      <button class="btn lg bad" id="qeNo">✗ Falló</button>
+    </div>
+    <div id="qeTags" class="marks" style="display:none"></div>
+  </div>
+  <div class="lineup" id="lineup"></div>
+  <div class="row" style="margin-top:12px"><button class="btn lg go" id="qeNext">Siguiente →</button></div>
+ </div>
+</section>
+
+<!-- 7 CARRERA -->
+<section class="slide" data-bg="mint" data-min="27–32" data-name="La carrera">
+ <div class="wrap">
+  <span class="kicker">Juego 4 · 27–32 min</span>
+  <h1>Carrera de verbos: Nico contra Lucía.</h1>
+  <p class="lead">Junta las piezas: persona + verbo + comida. Si está bien, Nico acelera. Si no, se le pincha la rueda y Lucía avanza.</p>
+  <div class="stage" id="race"></div>
+  <div class="card">
+    <div class="chips" id="rcChips"></div>
+    <div class="reveal" id="rcAns"></div>
+    <div class="row" style="margin-top:8px">
+      <button class="btn" id="rcShow">Ver respuesta</button>
+      <button class="btn lg ok" id="rcOk">✓ Bien</button>
+      <button class="btn lg bad" id="rcNo">✗ Falló</button>
+      <span class="pill" id="rcScore"></span>
+    </div>
+    <div id="rcTags" class="marks" style="display:none"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 8 ENTREVISTA -->
+<section class="slide" data-bg="vio" data-min="32–37" data-name="Entrevista a Lucía">
+ <div class="wrap">
+  <span class="kicker">Ahora preguntas tú · 32–37 min</span>
+  <h1>Lucía solo responde si la pregunta está bien.</h1>
+  <div class="interview">
+    <div style="text-align:center"><div class="nico actor" id="nLucia"></div></div>
+    <div>
+      <div class="card find">
+        <div class="ico" id="ivIco"></div>
+        <div><div class="count">QUIERES SABER…</div><div class="huge" id="ivWhat" style="font-size:clamp(24px,3vw,38px)"></div><div class="reveal" id="ivModel"></div></div>
+      </div>
+      <div class="row">
+        <button class="btn lg ok" id="ivOk">✓ Pregunta bien</button>
+        <button class="btn lg bad" id="ivNo">✗ Pregunta mal</button>
+        <button class="btn" id="ivShow">Ver pregunta modelo</button>
+        <button class="btn go" id="ivNext">Siguiente →</button>
+      </div>
+      <div id="ivTags" class="marks" style="display:none"></div>
+      <div class="card" style="margin-top:12px"><div class="count">LO QUE SABES DE LUCÍA</div><div class="profile" id="ivProfile"></div></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- 9 GLOBO -->
+<section class="slide" data-bg="sun" data-min="37–41" data-name="Examen online: el globo">
+ <div class="wrap">
+  <span class="kicker">Como en el examen online · 37–41 min</span>
+  <h1>Cada respuesta correcta sube el globo.</h1>
+  <div class="fillwrap">
+    <div>
+      <div class="fill" id="fill"></div>
+      <div class="row" style="margin-top:12px"><button class="btn lg go" id="fillCheck">Comprobar</button><button class="btn lg" id="fillReset">Borrar</button><span class="pill" id="fillScore"></span></div>
+    </div>
+    <div class="stage" id="balloon"></div>
+  </div>
+ </div>
+</section>
+
+<!-- 10 RELÁMPAGO -->
+<section class="slide" data-bg="pink" data-min="41–45" data-name="Relámpago con vidas">
+ <div class="wrap">
+  <span class="kicker">Simulacro oral · 41–45 min</span>
+  <h1>Relámpago: tres vidas, toda la unidad 3.</h1>
+  <div class="hud"><span class="pill lives" id="flLives"></span><span class="pill" id="flStars">⭐ 0</span><span class="pill" id="flCount"></span></div>
+  <div class="flash-grid">
+    <div style="text-align:center;position:relative" id="flStage"><div class="nico actor" id="nFlash"></div></div>
+    <div class="card">
+      <div><span class="unit" id="flUnit"></span><span class="unit" id="flType"></span></div>
+      <div class="huge" id="flQ" style="margin:8px 0"></div>
+      <div class="pace"><i id="flPace"></i></div>
+      <div class="reveal" id="flModel"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn lg ok" id="flOk">✓ Bien</button><button class="btn lg bad" id="flNo">✗ Falló</button>
+        <button class="btn" id="flShow">Ejemplo</button><button class="btn go" id="flNext">Siguiente →</button>
+      </div>
+      <div id="flTags" class="marks" style="display:none"></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- 11 POSTAL -->
+<section class="slide" data-bg="mint" data-min="45–48" data-name="Presentación escrita">
+ <div class="wrap">
+  <span class="kicker">Como en el examen escrito · 45–48 min</span>
+  <h1>Preséntate a Nico por escrito.</h1>
+  <div class="postal">
+    <div>
+      <textarea id="wText" placeholder="¡Hola, Nico! Me llamo…" spellcheck="false" autocomplete="off"></textarea>
+      <div class="row"><button class="btn lg go" id="wCheck">Revisar</button><button class="btn" id="wRead">🔊 Que Nico la lea</button><span class="count" id="wWords">0 PALABRAS</span></div>
+      <div class="analysis" id="wOut"></div>
+    </div>
+    <div>
+      <div class="stamp"><div class="nico actor" id="nPost" style="--w:130px"></div></div>
+      <div class="req" id="wReq" style="margin-top:10px"></div>
+    </div>
+  </div>
+ </div>
+</section>
+
+<!-- 12 CIERRE -->
+<section class="slide" data-bg="vio" data-min="48–50" data-name="Cierre">
+ <div class="wrap">
+  <span class="kicker">Cierre · 48–50 min</span>
+  <h1>Esto es lo que entrenaste hoy.</h1>
+  <div class="grid2" style="grid-template-columns:1fr 200px;align-items:center">
+    <div class="card"><div class="areas" id="areas"></div></div>
+    <div style="text-align:center"><div class="nico actor" id="nEnd" style="--w:180px"></div></div>
+  </div>
+  <div class="card" style="background:var(--yellow)">
+    <div class="f" style="font-size:22px">📥 Para el alumno</div>
+    <p style="margin:6px 0 10px;font-weight:700">Descarga tu resumen: las reglas, las frases que dijiste bien, lo que tienes que practicar y tu tarea. <b>Mándale ese archivo a tu profesora</b>: dentro va también tu informe.</p>
+    <button class="btn lg go" id="dlStudent">Descargar mi resumen</button>
+  </div>
+  <details class="card" open>
+    <summary class="f" style="font-size:20px;cursor:pointer">Para tu profesora (opcional)</summary>
+    <div style="display:grid;gap:10px;margin-top:10px">
+      <div style="font-weight:700">¿Qué tal hablaste hoy? (1 = me costó mucho · 5 = muy bien) <div class="levels" id="rLevel"></div></div>
+      <label style="font-weight:700">¿Qué te costó más? (opcional)<textarea id="rNotes" rows="3" style="width:100%;font-family:'Nunito';font-size:17px;border:2px solid var(--line);border-radius:12px;padding:8px;margin-top:6px"></textarea></label>
+    </div>
+    <div class="row" style="margin:12px 0">
+      <button class="btn lg y" id="rCopy">Copiar informe</button>
+      <button class="btn lg" id="rDl">Descargar informe (.txt)</button>
+    </div>
+    <textarea id="report" readonly></textarea>
+  </details>
+ </div>
+</section>
+
+</main>
+
+<button class="notebtn" id="noteBtn">✎ Nota</button>
+<div class="notebox" id="noteBox">
+  <div class="count" style="margin-bottom:6px">NOTA PARA EL INFORME</div>
+  <input id="noteIn" placeholder="ej.: dice «me gusta los tacos»…">
+  <div class="row" style="margin-top:8px"><button class="btn go" id="noteSave">Guardar</button><button class="btn" id="noteClose">Cerrar</button></div>
+</div>
+<div class="toast" id="toast"></div>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+
+<nav class="nav">
+  <button class="btn lg" id="prev">← Anterior</button>
+  <div style="text-align:center"><div class="dots" id="dots"></div><div class="count" id="slideNum" style="margin-top:4px"></div></div>
+  <button class="btn lg go" id="next">Siguiente →</button>
+</nav>
+
+<script>
+/* ================= utilidades ================= */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const strip=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'');
+const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const isTyping=()=>['INPUT','TEXTAREA'].includes(document.activeElement.tagName);
+let esVoice=null;
+function pickVoice(){const v=speechSynthesis.getVoices();esVoice=v.find(x=>/es[-_](MX|US|419)/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))||null;}
+if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice;}
+function say(t,pitch=1){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=esVoice?esVoice.lang:'es-MX';if(esVoice)u.voice=esVoice;u.rate=.92;u.pitch=pitch;speechSynthesis.speak(u);}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1300);}
+function confetti(n=40){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=$('#confetti');const cols=['#6C3BFF','#FF3D7F','#FF8A00','#FFD23F','#00C2A8','#2D8CFF'];for(let i=0;i<n;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'vw';e.style.background=cols[i%cols.length];e.style.animationDelay=Math.random()*.4+'s';c.appendChild(e);setTimeout(()=>e.remove(),2400);}}
+
+/* ================= PERSONAJE ================= */
+const NICO={skin:'#F2C9A0',hair:'#3B2A20',hood:'#6C3BFF',pants:'#2D4A8A',shoe:'#FF3D7F',style:'short',eye:'#5B3A1E'};
+const LUCIA={skin:'#D9A47A',hair:'#1E1B1B',hood:'#FF8A00',pants:'#1E1B4B',shoe:'#00C2A8',style:'long',eye:'#5B3A1E'};
+function charSVG(c){
+  const curls=(n,r,ry,big)=>[...Array(n)].map((_,i)=>{const a=Math.PI*(1.0+i/(n-1));return `<circle cx="${80+Math.cos(a)*r}" cy="${60+Math.sin(a)*ry}" r="${big}" fill="${c.hair}"/>`;}).join('');
+  let hairBack='',hairFront='';
+  if(c.style==='long')hairBack=`<path class="hair" d="M40 62 Q38 18 80 18 Q122 18 120 62 L124 128 Q106 138 100 118 L60 118 Q54 138 36 128Z" fill="${c.hair}"/>`;
+  if(c.style==='longcurly')hairBack=`<g class="hair">${curls(14,40,44,12)}<circle cx="44" cy="96" r="13" fill="${c.hair}"/><circle cx="116" cy="96" r="13" fill="${c.hair}"/><circle cx="42" cy="118" r="12" fill="${c.hair}"/><circle cx="118" cy="118" r="12" fill="${c.hair}"/><circle cx="42" cy="76" r="13" fill="${c.hair}"/><circle cx="118" cy="76" r="13" fill="${c.hair}"/></g>`;
+  if(c.style==='long')hairFront=`<path class="hair" d="M46 58 Q46 26 80 24 Q114 26 114 58 Q104 40 88 40 Q90 48 80 50 Q72 40 58 44 Q50 48 46 58Z" fill="${c.hair}"/><circle cx="118" cy="40" r="7" fill="#FF3D7F"/>`;
+  else if(c.style==='short')hairFront=`<path class="hair" d="M44 62 Q40 24 80 22 Q120 24 116 62 Q110 46 98 42 L100 50 Q90 40 82 46 L80 38 Q72 46 62 42 L62 50 Q50 46 44 62Z" fill="${c.hair}"/>`;
+  else if(c.style==='curly'||c.style==='longcurly')hairFront=`<g class="hair">${curls(9,34,34,10)}</g>`;
+  else if(c.style==='bald')hairFront=`<path class="hair" d="M46 70 q-2 -14 6 -22" stroke="${c.hair}" stroke-width="8" fill="none" stroke-linecap="round"/><path class="hair" d="M114 70 q2 -14 -6 -22" stroke="${c.hair}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M66 36 q14 -6 28 0" stroke="rgba(255,255,255,.5)" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+  return `<svg viewBox="-20 -60 200 290" aria-hidden="true">
+  <g class="all">
+    <!-- efectos de fondo -->
+    <g class="fx fx-cloud"><g transform="translate(36 -58)"><ellipse cx="44" cy="22" rx="46" ry="18" fill="#7D8AA0"/><circle cx="26" cy="14" r="16" fill="#7D8AA0"/><circle cx="54" cy="8" r="20" fill="#7D8AA0"/></g>
+      ${[46,62,78,94,110,126].map((x,i)=>`<line class="drop" style="animation-delay:${i*.12}s" x1="${x}" y1="-16" x2="${x-3}" y2="-4" stroke="#2D8CFF" stroke-width="3.5" stroke-linecap="round"/>`).join('')}</g>
+    <g class="fx fx-heat">${[50,80,110].map((x,i)=>`<path style="animation-delay:${i*.3}s" d="M${x} 10 q6 -8 0 -16 q-6 -8 0 -16" stroke="#FF5A3C" stroke-width="3" fill="none"/>`).join('')}</g>
+    ${hairBack}
+    <!-- piernas -->
+    <rect x="62" y="150" width="15" height="48" rx="7" fill="${c.pants}"/><rect x="83" y="150" width="15" height="48" rx="7" fill="${c.pants}"/>
+    <ellipse cx="68" cy="200" rx="13" ry="7" fill="${c.shoe}"/><ellipse cx="92" cy="200" rx="13" ry="7" fill="${c.shoe}"/>
+    <!-- brazos -->
+    <g class="armL"><rect x="34" y="112" width="15" height="42" rx="7.5" fill="${c.hood}"/><circle cx="41.5" cy="156" r="7" fill="${c.skin}"/></g>
+    <g class="armR"><rect x="111" y="112" width="15" height="42" rx="7.5" fill="${c.hood}"/><circle cx="118.5" cy="156" r="7" fill="${c.skin}"/>
+      <g class="acc acc-umbrella"><line x1="118" y1="156" x2="118" y2="40" stroke="#1E1B4B" stroke-width="4"/><path d="M60 46 Q118 -6 176 46 Q162 36 147 46 Q132 36 118 46 Q104 36 89 46 Q74 36 60 46Z" fill="#FF3D7F" stroke="#1E1B4B" stroke-width="3"/></g>
+      <g class="acc acc-ice"><path d="M112 150 l7 22 l7 -22z" fill="#E8B26A"/><circle cx="119" cy="146" r="9" fill="#FF8FB8"/></g>
+    </g>
+    <!-- torso -->
+    <path d="M48 154 L50 120 Q54 104 80 104 Q106 104 110 120 L112 154 Z" fill="${c.hood}"/>
+    <path d="M66 136 h28 v12 h-28z" fill="rgba(0,0,0,.12)" rx="4"/>
+    <path d="M72 104 L80 116 L88 104" stroke="rgba(255,255,255,.7)" stroke-width="3" fill="none"/>
+    <g class="acc acc-scarf"><path d="M56 104 Q80 116 104 104 L104 114 Q80 126 56 114Z" fill="#F0384A"/><rect x="90" y="112" width="12" height="26" rx="4" fill="#F0384A"/></g>
+    <g class="fx fx-drip">${[58,72,88,102].map((x,i)=>`<line style="animation-delay:${i*.25}s" x1="${x}" y1="120" x2="${x}" y2="128" stroke="#2D8CFF" stroke-width="3" stroke-linecap="round"/>`).join('')}</g>
+    <rect x="74" y="94" width="12" height="14" fill="${c.skin}"/>
+    <!-- cabeza -->
+    <g class="head">
+      <circle cx="46" cy="66" r="7" fill="${c.skin}"/><circle cx="114" cy="66" r="7" fill="${c.skin}"/>
+      <circle cx="80" cy="64" r="34" fill="${c.skin}"/>
+      <circle class="tint" cx="80" cy="64" r="34" fill="#7FB3FF"/>
+      ${hairFront}
+      <ellipse class="cheek" cx="60" cy="76" rx="7" ry="4" fill="#FF7FA3"/><ellipse class="cheek" cx="100" cy="76" rx="7" ry="4" fill="#FF7FA3"/>
+      <path class="brow" d="M60 50 q8 -5 16 0" stroke="${c.hair}" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path class="brow" d="M84 50 q8 -5 16 0" stroke="${c.hair}" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <g class="eye"><ellipse cx="68" cy="64" rx="7" ry="8.5" fill="#fff"/><g class="pupil"><circle cx="69" cy="65" r="5" fill="${c.eye||'#1E1B4B'}"/><circle cx="69" cy="65" r="2.3" fill="#1E1B4B"/><circle cx="70.5" cy="63" r="1.6" fill="#fff"/></g><rect class="lid" x="60" y="55" width="16" height="18" fill="${c.skin}"/></g>
+      <g class="eye"><ellipse cx="92" cy="64" rx="7" ry="8.5" fill="#fff"/><g class="pupil"><circle cx="93" cy="65" r="5" fill="${c.eye||'#1E1B4B'}"/><circle cx="93" cy="65" r="2.3" fill="#1E1B4B"/><circle cx="94.5" cy="63" r="1.6" fill="#fff"/></g><rect class="lid" x="84" y="55" width="16" height="18" fill="${c.skin}"/></g>
+      <path class="eh" d="M61 66 Q68 57 75 66" stroke="#1E1B4B" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path class="eh" d="M85 66 Q92 57 99 66" stroke="#1E1B4B" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <path class="m m-neutral" d="M72 82 Q80 87 88 82" stroke="#7A2E2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path class="m m-smile" d="M67 78 Q80 98 93 78 Z" fill="#7A2E2E"/><path class="m m-smile" d="M73 88 Q80 93 87 88 Q80 86 73 88Z" fill="#FF7FA3"/>
+      <path class="m m-frown" d="M70 89 Q80 79 90 89" stroke="#7A2E2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse class="m m-o" cx="80" cy="85" rx="5.5" ry="7" fill="#7A2E2E"/>
+      <g class="m m-teeth"><rect x="69" y="79" width="22" height="9" rx="3" fill="#fff" stroke="#7A2E2E" stroke-width="2"/><path d="M74 79v9M80 79v9M86 79v9" stroke="#7A2E2E" stroke-width="1.5"/></g>
+      <path class="m m-wavy" d="M70 84 q3 -4 6 0 q3 4 6 0 q3 -4 6 0" stroke="#7A2E2E" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path class="tear" d="M62 74 q4 7 0 10 q-4 -3 0 -10z" fill="#2D8CFF"/>
+      <path class="sweat" d="M112 44 q4 7 0 10 q-4 -3 0 -10z" fill="#2D8CFF"/><path class="sweat" style="animation-delay:.5s" d="M48 48 q4 7 0 10 q-4 -3 0 -10z" fill="#2D8CFF"/>
+      <g class="acc acc-glasses"><rect x="58" y="58" width="20" height="13" rx="5" fill="#1E1B4B"/><rect x="82" y="58" width="20" height="13" rx="5" fill="#1E1B4B"/><path d="M78 63h4" stroke="#1E1B4B" stroke-width="3"/><path d="M61 61h7" stroke="#fff" stroke-width="2" opacity=".6"/></g>
+      <g class="acc acc-beanie"><path d="M44 52 Q46 18 80 18 Q114 18 116 52 Z" fill="#00C2A8"/><rect x="42" y="46" width="76" height="12" rx="6" fill="#008F7C"/><circle cx="80" cy="16" r="9" fill="#FFD23F"/></g>
+      <g class="acc acc-cap"><path d="M46 50 Q48 22 80 22 Q112 22 114 50Z" fill="#2D8CFF"/><path d="M80 48 h44 q4 6 -4 8 h-40z" fill="#1A5FBF"/></g>
+    </g>
+    <!-- efectos delante -->
+    <g class="fx fx-spark"><path d="M20 30 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z" fill="#FFD23F"/><path d="M140 20 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z" fill="#FF3D7F"/><path d="M150 100 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z" fill="#00C2A8"/><path d="M6 110 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z" fill="#6C3BFF"/></g>
+    <g class="fx fx-ice"><text x="10" y="60" font-size="22" fill="#7FB3FF">❄</text><text x="140" y="40" font-size="26" fill="#7FB3FF">❄</text><text x="150" y="130" font-size="18" fill="#7FB3FF">❄</text><path d="M70 100 l4 10 l4 -10z M82 100 l3 8 l3 -8z" fill="#BFE0FF"/></g>
+    <g class="fx fx-wind"><path d="M-20 40 h90" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M-10 90 h120" stroke="#fff" stroke-width="5" stroke-linecap="round" style="animation-delay:.4s"/><path d="M0 140 h80" stroke="#fff" stroke-width="5" stroke-linecap="round" style="animation-delay:.7s"/></g>
+    <g class="fx fx-zap"><path d="M130 -40 l-18 34 h16 l-12 32 l34 -44 h-16 l12 -22z" fill="#FFD23F" stroke="#1E1B4B" stroke-width="2"/></g>
+    <g class="fx fx-q"><text x="120" y="10" font-size="38" font-family="Fredoka, sans-serif" font-weight="700" fill="#6C3BFF">?</text><text x="20" y="0" font-size="28" font-family="Fredoka, sans-serif" font-weight="700" fill="#FF3D7F">?</text></g>
+    <g class="fx fx-hearts"><path d="M120 10 c-6 -8 -18 -2 -10 6 l10 8 l10 -8 c8 -8 -4 -14 -10 -6z" fill="#FF3D7F"/><path d="M30 20 c-5 -7 -15 -2 -8 5 l8 7 l8 -7 c7 -7 -3 -12 -8 -5z" fill="#FF3D7F"/><path d="M80 -14 c-5 -7 -15 -2 -8 5 l8 7 l8 -7 c7 -7 -3 -12 -8 -5z" fill="#FF8FB8"/></g>
+  </g></svg><div class="bubble"></div>`;
+}
+function makeChar(el,c){el.innerHTML=charSVG(c);el._c=c;return el;}
+const STATES=['happy','sad','wet','cold','hot','blown','scared','confused','love'];
+function react(el,state,ms=1800,bubble){
+  if(!el)return;STATES.forEach(s=>el.classList.remove(s));void el.offsetWidth;el.classList.add(state);
+  const b=el.querySelector('.bubble');if(bubble&&b){b.textContent=bubble;b.classList.add('on');}
+  clearTimeout(el._t);el._t=setTimeout(()=>{el.classList.remove(state);if(b)b.classList.remove('on');},ms);
+}
+function wear(el,acc){el.classList.remove('w-umbrella','w-glasses','w-scarf','w-beanie','w-cap','w-ice');if(acc)acc.split(' ').forEach(a=>el.classList.add('w-'+a));}
+
+/* ================= REGISTRO ================= */
+const AREAS={
+  B:'Hacer preguntas (imanes)',D:'Gustar: me / te / le + gusta / gustan',F:'Comida y bebida (como, bebo, preparo, cocino)',
+  K:'Tercera persona (mi mamá cocina, Nico bebe…)',C:'Tener: edad, hambre, sed',E:'Descripción: pelo y ojos',
+  H:'Saludos y presentarse',J:'Escrito: tildes, ñ, ¿ ?'
+};
+const LOG=[],NOTES=[],seen=new Set();let level=null;
+function log(area,ok,item,tag,model){LOG.push({area,ok,item,tag:tag||'',model:model||'',slide:slides[cur].dataset.name});}
+const TAGS=[['orden','✗ orden'],['verbo','✗ verbo/persona'],['hace','✗ hace/está/tengo'],['pron','✗ pronunciación'],['vocab','✗ vocabulario'],['incompleta','✗ incompleta'],['bloqueo','✗ no sale']];
+/* fila de etiquetas que aparece tras pulsar ✗ (opcional) */
+function tagRow(box,onTag){
+  box.style.display='flex';
+  box.innerHTML=`<span class="lbl">¿Qué falló? (opcional)</span>`+TAGS.map(t=>`<button class="mk nob" data-t="${t[0]}">${t[1]}</button>`).join('');
+  box.querySelectorAll('.mk').forEach(b=>b.onclick=()=>{box.querySelectorAll('.mk').forEach(x=>x.disabled=true);b.classList.add('on');onTag(b.dataset.t);toast('Anotado');});
+}
+function hideTags(box){box.style.display='none';box.innerHTML='';}
+/* marcas completas en línea (para el calentamiento) */
+function marks(box,area,getItem,model,onOk,onNo){
+  box.innerHTML=`<div class="marks"><button class="mk okb" data-t="ok">✓ bien</button>${TAGS.map(t=>`<button class="mk nob" data-t="${t[0]}">${t[1]}</button>`).join('')}</div>`;
+  box.querySelectorAll('.mk').forEach(b=>b.onclick=()=>{
+    if(b.classList.contains('on'))return;const ok=b.dataset.t==='ok';
+    if(ok)box.querySelectorAll('.mk').forEach(x=>x.disabled=true);else box.querySelector('[data-t="ok"]').disabled=true;
+    b.classList.add('on');log(area,ok,getItem(),ok?'':b.dataset.t,model);(ok?onOk:onNo)&&(ok?onOk:onNo)();
+  });
+}
+
+/* ================= navegación ================= */
+const slides=$$('.slide');let cur=0;
+$('#dots').innerHTML=slides.map(()=>'<i></i>').join('');
+function go(n){
+  cur=Math.max(0,Math.min(slides.length-1,n));seen.add(cur);
+  slides.forEach((s,i)=>s.classList.toggle('on',i===cur));
+  $$('#dots i').forEach((d,i)=>{d.classList.toggle('on',i===cur);d.classList.toggle('seen',seen.has(i)&&i!==cur);});
+  $('#slideNum').textContent=`${cur+1} / ${slides.length} · MIN ${slides[cur].dataset.min}`;$('#main').scrollTop=0;
+  if(slides[cur].dataset.name==='Cierre'){renderAreas();buildReport();setTimeout(()=>{react($('#nEnd'),'happy',2500);confetti(60);},400);}
+  if(slides[cur].dataset.name==='La unidad 3 en cuatro bloques')renderEvid();
+}
+$('#prev').onclick=()=>go(cur-1);$('#next').onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{if(isTyping())return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});
+/* el reloj arranca solo */
+let secs=0,tick=null;const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function startClock(){if(tick)return;tick=setInterval(()=>{secs++;$('#clock').textContent=fmt(secs);$('#clock').style.color=secs>=3000?'#FF8FA0':'';},1000);$('#clockBtn').textContent='Pausa';}
+$('#clockBtn').onclick=()=>{if(tick){clearInterval(tick);tick=null;$('#clockBtn').textContent='Seguir';}else startClock();};
+$('#clockReset').onclick=()=>{secs=0;$('#clock').textContent='00:00';};
+startClock();
+$('#noteBtn').onclick=()=>{$('#noteBox').classList.toggle('on');$('#noteIn').focus();};
+$('#noteClose').onclick=()=>$('#noteBox').classList.remove('on');
+const saveNote=()=>{const v=$('#noteIn').value.trim();if(!v)return;NOTES.push(`[${slides[cur].dataset.name} · ${fmt(secs)}] ${v}`);$('#noteIn').value='';$('#noteBox').classList.remove('on');toast('Nota guardada');};
+$('#noteSave').onclick=saveNote;$('#noteIn').addEventListener('keydown',e=>{if(e.key==='Enter')saveNote();});
+
+/* ================= 1 · calentamiento ================= */
+makeChar($('#nWarm'),NICO);
+const REC=[
+  ['Responde: ¿Qué comes normalmente?','F','Normalmente, como pollo con arroz.'],['Responde: ¿Qué te gusta?','D','Me gusta la pizza y me gustan los tacos.'],['Responde: ¿Cómo es tu pelo?','E','Mi pelo es corto y castaño.'],
+  ['Pregúntame qué bebo.','B','¿Qué bebes?'],['Pregúntame cuántos años tengo.','B','¿Cuántos años tienes?'],['Pregúntame si tengo hambre.','B','¿Tienes hambre?']
+];
+$('#recList').innerHTML=REC.map((r,i)=>`<li style="margin:4px 0">${r[0].replace(/^(Responde:|Pregúntame)/,m=>`<span class="${m.startsWith('R')?'a':'q'}">${m}</span>`)}<div id="rec${i}"></div></li>`).join('');
+REC.forEach((r,i)=>marks($('#rec'+i),r[1],()=>r[0],r[2],()=>react($('#nWarm'),'happy',1600,'¡Bien!'),()=>react($('#nWarm'),'sad',1800,'Oh, no…')));
+setTimeout(()=>react($('#nWarm'),'happy',1400,'¡Hola!'),600);
+
+/* ================= 2 · bloques U3 ================= */
+makeChar($('#nEvid'),NICO);
+const BLOCKS=[['🍽️','Comer y beber','como · bebo · preparo · cocino'],['😋','Gustar','me gusta la pizza · me gustan los tacos'],['💇','Descripción','pelo largo, rizado, castaño · ojos azules'],['👋','Saludos y yo','¿Cómo estás? · me llamo · tengo 13 años · tengo hambre']];
+function renderEvid(){
+  $('#blocks').innerHTML=BLOCKS.map((b,i)=>`<div class="blk" style="animation-delay:${i*.18}s"><div class="ic">${b[0]}</div><h3>${b[1]}</h3><p>${b[2]}</p></div>`).join('');
+  setTimeout(()=>react($('#nEvid'),'happy',2000,'¡Vamos a repasarlo todo!'),700);
+}
+/* ================= 3 · gusta / gustan ================= */
+const GONE=[['🍕','la pizza'],['🍦','el helado'],['🥦','el brócoli'],['☕','el café'],['🍰','el pastel'],['🧀','el queso'],['🍋','la limonada']];
+const GMANY=[['🌮🌮🌮','los tacos'],['🍟🍟🍟','las papas fritas'],['🍓🍎🍌','las frutas'],['🫘🫘🫘','los frijoles'],['🍔🍔','las hamburguesas'],['🌶️🌶️🌶️','los jalapeños'],['🥕🥦🌽','los vegetales']];
+const WHO=[['a mí','Me'],['a ti','Te'],['a Nico','A Nico le'],['a mi mamá','A mi mamá le']];
+let gI=0,whoI=0;
+$('#who').innerHTML=WHO.map((w,i)=>`<button class="btn" data-w="${i}">${w[0]}</button>`).join('');
+$$('#who button').forEach(b=>b.onclick=()=>{whoI=+b.dataset.w;showG(false);});
+function showG(next=true){
+  if(next)gI=(gI+1)%GONE.length;
+  $$('#who button').forEach((b,i)=>b.classList.toggle('on',i===whoI));
+  const one=GONE[gI],many=GMANY[gI],w=WHO[whoI][1];
+  $('#dish1').innerHTML=[...one[0]].filter(x=>x.trim()).map((e,i)=>`<span style="animation-delay:${i*.12}s">${e}</span>`).join('');
+  $('#dish2').innerHTML=Array.from(many[0].matchAll(/\p{Extended_Pictographic}/gu)).map((m,i)=>`<span style="animation-delay:${i*.15}s">${m[0]}</span>`).join('');
+  $('#gs1').innerHTML=`${w} <span class="g1">gusta</span> ${one[1]}.`;
+  $('#gs2').innerHTML=`${w} <span class="g2">gustan</span> ${many[1]}.`;
+  setTimeout(()=>say(`${w} gusta ${one[1]}. ${w} gustan ${many[1]}.`),500);
+}
+$('#gNext').onclick=()=>showG(true);
+showG(false);
+/* ================= 4 · puente ================= */
+/* [respuesta, piezas correctas [texto,rol], trampa [texto,rol]] */
+const BRIDGE=[
+  ['Me gustan los tacos.',[['¿Qué','w'],['te gusta?','v']],['me gusta?','v']],
+  ['Bebo agua.',[['¿Qué','w'],['bebes','v'],['tú?','p']],['bebo','v']],
+  ['Estoy muy bien, gracias.',[['¿Cómo','w'],['estás?','v']],['eres?','v']],
+  ['Me llamo Leo.',[['¿Cómo','w'],['te llamas?','v']],['me llamo?','v']],
+  ['Tengo trece años.',[['¿Cuántos años','w'],['tienes?','v']],['eres?','v']],
+  ['Mi pelo es corto.',[['¿Cómo','w'],['es','v'],['tu pelo?','p']],['mi pelo','p']],
+  ['Mis ojos son azules.',[['¿De qué color','w'],['son','v'],['tus ojos?','p']],['es','v']],
+  ['A él le gusta el pescado.',[['¿Qué','w'],['le gusta','v'],['a él?','p']],['te gusta','v']],
+  ['Sí, tengo sed.',[['¿Tienes','v'],['sed?','p']],['¿Estás','v']],
+  ['Preparo una sopa.',[['¿Qué','w'],['preparas','v'],['tú?','p']],['preparo','v']],
+  ['Ella se llama Ana.',[['¿Cómo','w'],['se llama','v'],['ella?','p']],['te llamas','v']],
+  ['Sí, me gustan las frutas.',[['¿Te gustan','v'],['las frutas?','p']],['¿Te gusta','v']]
+];
+const NPL=8;let brList=[],brI=0,brPos=0,brPlaced=[],brFails=0,brTiles=[];
+function buildBridgeStage(){
+  let h=`<div class="wave"></div><div class="wave b"></div><div class="cliff l"></div><div class="cliff r"></div><div class="rope"></div>`;
+  for(let i=0;i<NPL;i++)h+=`<div class="plank" id="pl${i}" style="left:${13+i*(74/NPL)+.3}%"></div>`;
+  h+=`<div class="treasure">🏆</div><div class="nico actor" id="nBridge"></div>`;
+  $('#bridge').innerHTML=h;makeChar($('#nBridge'),NICO);placeActor();
+}
+function placeActor(){const a=$('#nBridge');a.style.left=(brPos===0?7:13+(brPos-.5)*(74/NPL))+'%';if(brPos>=NPL)a.style.left='93%';}
+function startBridge(){brList=shuffle(BRIDGE);brI=0;brPos=0;buildBridgeStage();loadBr();}
+function loadBr(){
+  if(brPos>=NPL){$('#brFb').innerHTML='<span class="okc">¡Nico cruzó el puente! 🏆</span>';$('#brTiles').innerHTML='';$('#brSlots').innerHTML='';$('#brAns').textContent='';return;}
+  if(brI>=brList.length){brList=shuffle(BRIDGE);brI=0;}
+  const it=brList[brI];brPlaced=[];brFails=0;$('#brFb').textContent='';
+  $('#brAns').textContent=it[0];$('#brInfo').textContent=`Tablas: ${brPos} / ${NPL}`;
+  brTiles=shuffle([...it[1].map((x,k)=>({x,k})),{x:it[2],k:-1}]);
+  $('#brTiles').innerHTML=brTiles.map((o,j)=>`<button class="tile ${o.x[1]}" data-j="${j}">${o.x[0]}</button>`).join('');
+  $$('#brTiles .tile').forEach(b=>b.onclick=()=>{if(b.classList.contains('used'))return;b.classList.add('used');brPlaced.push(+b.dataset.j);renderBr();});
+  renderBr();
+}
+function renderBr(bad=[]){
+  const it=brList[brI];let h=brPlaced.map((j,p)=>`<button class="tile ${brTiles[j].x[1]} ${bad.includes(p)?'badt':''}" data-p="${p}">${brTiles[j].x[0]}</button>`).join('');
+  for(let i=brPlaced.length;i<it[1].length;i++)h+='<span class="tile empty"></span>';
+  $('#brSlots').innerHTML=h;
+  $$('#brSlots [data-p]').forEach(b=>b.onclick=()=>{const p=+b.dataset.p,j=brPlaced[p];brPlaced.splice(p,1);$(`#brTiles .tile[data-j="${j}"]`).classList.remove('used');renderBr();});
+}
+function splashAt(left){const s=document.createElement('div');s.className='splash';s.style.left=left;for(let i=0;i<10;i++){const d=document.createElement('i');d.style.setProperty('--dx',(Math.random()*120-60)+'px');d.style.setProperty('--dy',(-40-Math.random()*60)+'px');s.appendChild(d);}$('#bridge').appendChild(s);setTimeout(()=>s.remove(),1000);}
+$('#brReset').onclick=()=>{brPlaced=[];$$('#brTiles .tile').forEach(t=>t.classList.remove('used'));renderBr();};
+$('#brCheck').onclick=()=>{
+  const it=brList[brI];if(!it||brPos>=NPL)return;
+  if(brPlaced.length<it[1].length){$('#brFb').textContent='Faltan piezas.';return;}
+  const got=brPlaced.map(j=>brTiles[j].x[0]),want=it[1].map(x=>x[0]);
+  const q=want.join(' ');
+  if(got.join('|')===want.join('|')){
+    log('B',brFails===0,`${it[0]} → ${q}`,brFails?'orden':'',q);
+    $(`#pl${brPos}`).classList.add('on');brPos++;placeActor();
+    react($('#nBridge'),'happy',1400);say(q);
+    $('#brFb').innerHTML=`<span class="okc">¡Tabla puesta!</span> Dila en voz alta: <b>${q}</b>`;
+    if(brPos>=NPL){setTimeout(()=>{confetti(80);react($('#nBridge'),'happy',3000,'¡Lo logramos!');loadBr();},1000);}
+    else setTimeout(()=>{brI++;loadBr();},2300);
+  } else {
+    brFails++;
+    const bad=[];got.forEach((g,p)=>{if(g!==want[p])bad.push(p);});renderBr(bad);
+    const usedTrap=brPlaced.some(j=>brTiles[j].k===-1);
+    $('#brFb').innerHTML=usedTrap?'<span class="no" style="text-decoration:none">¡Pieza trampa!</span> Esa pieza no va en la pregunta.':'¡El orden no aguanta! Recuerda los imanes: palabra de pregunta + verbo.';
+    /* consecuencia: la tabla se rompe y Nico cae al agua */
+    const a=$('#nBridge');const left=a.style.left;
+    const pk=document.createElement('div');pk.className='plank crack';pk.style.left=`calc(${left} - 4%)`;pk.style.opacity='1';$('#bridge').appendChild(pk);setTimeout(()=>pk.remove(),900);
+    react(a,'scared',900);a.classList.add('fall');setTimeout(()=>splashAt(left),900);
+    setTimeout(()=>{a.classList.remove('fall');react(a,'wet',1800,'¡Brrr! Otra vez…');},1500);
+    if(brFails===2){say(q);$('#brFb').innerHTML+=` <b>Escucha:</b> ${q}`;}
+  }
+};
+startBridge();
+
+/* ================= 5 · el plato de Nico ================= */
+/* [enunciado, comida en el plato, correcta, [incorrectas], área, explicación] */
+const DN=[
+  ['A ti 👍 <span class="food">🍕</span> la pizza','🍕','Me gusta la pizza.',['Me gustan la pizza.','Te gusta la pizza.'],'D','Una pizza → gusta. A mí → me.'],
+  ['A ti 👍 <span class="food">🌮🌮🌮</span> los tacos','🌮🌮🌮','Me gustan los tacos.',['Me gusta los tacos.','Me gustan el taco.'],'D','Muchos tacos → gustan.'],
+  ['A Nico 👍 <span class="food">🍟🍟</span> las papas fritas','🍟🍟','A Nico le gustan las papas fritas.',['A Nico le gusta las papas fritas.','A Nico me gustan las papas fritas.'],'D','A Nico → le. Muchas → gustan.'],
+  ['A Nico 👎 <span class="food">🥦</span> el brócoli','🥦','A Nico no le gusta el brócoli.',['A Nico no le gustan el brócoli.','Nico no gusta el brócoli.'],'D','Un brócoli → gusta. El “no” delante de “le”.'],
+  ['Pregunta a Nico 👍 <span class="food">🍦</span> el helado','🍦','¿Te gusta el helado?',['¿Me gusta el helado?','¿Te gustan el helado?'],'B','A Nico (tú) → te. Un helado → gusta.'],
+  ['A Lucía 👍 <span class="food">🍓🍎🍌</span> las frutas','🍓🍎🍌','A Lucía le gustan las frutas.',['A Lucía le gusta las frutas.','A Lucía te gustan las frutas.'],'D','A Lucía → le. Muchas frutas → gustan.'],
+  ['A ti 👎 <span class="food">🫘🫘</span> los frijoles','🫘🫘','No me gustan los frijoles.',['No me gusta los frijoles.','Me no gustan los frijoles.'],'D','“No” delante. Muchos → gustan.'],
+  ['Nico + beber + <span class="food">🥛</span> la leche','🥛','Nico bebe leche.',['Nico bebo leche.','Nico come leche.'],'K','Nico → bebe. La leche se bebe.'],
+  ['Yo + comer + <span class="food">🍲</span> la sopa','🍲','Yo como sopa.',['Yo come sopa.','Yo bebo sopa.'],'F','Yo → como.'],
+  ['Lucía + preparar + <span class="food">🥗</span> una ensalada','🥗','Lucía prepara una ensalada.',['Lucía preparo una ensalada.','Lucía preparas una ensalada.'],'K','Lucía → prepara.'],
+  ['Pregunta a Nico qué bebe <span class="food">🧃</span>','🧃','¿Qué bebes?',['¿Qué bebo?','¿Qué tú bebes?'],'B','Imanes: ¿Qué + bebes?'],
+  ['Mi mamá + cocinar + <span class="food">🐟</span> el pescado','🐟','Mi mamá cocina pescado.',['Mi mamá cocino pescado.','Mi mamá cocinas pescado.'],'K','Mi mamá → cocina.'],
+  ['Nico quiere comer ya <span class="food">🍽️</span>','🍔','Nico tiene hambre.',['Nico está hambre.','Nico es hambre.'],'C','Hambre → tener.'],
+  ['Tú quieres beber <span class="food">🥤</span>','🥤','Tengo sed.',['Estoy sed.','Soy sed.'],'C','Sed → tengo.']
+];
+let dnL=[],dnI=0,dnLock=false;
+function dineScene(){$('#dine').innerHTML=`<div class="lamp"></div><div class="nico actor" id="nDine"></div><div class="table"></div><div class="bigplate" id="bigplate"></div>`;makeChar($('#nDine'),NICO);}
+function startDn(){dnL=shuffle(DN);dnI=0;dineScene();loadDn();}
+function loadDn(){
+  if(dnI>=dnL.length){$('#dnPrompt').textContent='¡Nico está lleno! 🤤';$('#dnOpts').innerHTML='';$('#dnCount').textContent='';$('#dnNext').textContent='Otra ronda ↺';react($('#nDine'),'happy',3000,'¡Gracias!');confetti(50);return;}
+  $('#dnNext').textContent='Siguiente →';dnLock=false;const d=dnL[dnI];
+  $('#bigplate').innerHTML='';wear($('#nDine'),null);
+  $('#dnCount').textContent=`${dnI+1} / ${dnL.length}`;$('#dnPrompt').innerHTML=d[0];$('#dnFb').textContent='';
+  $('#dnOpts').innerHTML=shuffle([d[2],...d[3]]).map(o=>`<button class="opt" data-o="${o}">${o}</button>`).join('');
+  $$('#dnOpts .opt').forEach(b=>b.onclick=()=>{
+    if(dnLock)return;dnLock=true;const ok=b.dataset.o===d[2];const n=$('#nDine');
+    b.classList.add(ok?'right':'wrong');if(!ok)$$('#dnOpts .opt').find(x=>x.dataset.o===d[2]).classList.add('right');
+    if(ok){$('#bigplate').innerHTML=Array.from(d[1].matchAll(/\p{Extended_Pictographic}/gu)).map((m,i)=>`<span style="animation-delay:${i*.15}s">${m[0]}</span>`).join('');react(n,'love',2200,'¡Mmm, qué rico!');$('#dnFb').innerHTML=`<span class="okc">¡Bien!</span> ${d[5]}`;}
+    else{$('#bigplate').innerHTML='<span>🌶️</span>';react(n,'hot',2600,'¡Aaah, pica!');$('#dnFb').innerHTML=`<span class="no" style="text-decoration:none">¡Jalapeño!</span> Era: <b>${d[2]}</b>`;}
+    say(d[2]);log(d[4],ok,d[2]+(ok?'':` (eligió «${b.dataset.o}»)`),ok?'':(d[4]==='B'?'orden':'verbo'),d[2]);
+  });
+}
+$('#dnNext').onclick=()=>{if(dnI>=dnL.length){startDn();return;}dnI++;loadDn();};
+startDn();
+
+/* ================= 6 · ¿quién es? ================= */
+const HC={castaño:'#7B4A26',rubio:'#E3B94F',negro:'#1E1B1B',pelirrojo:'#C4471D',gris:'#B4B4B4'};
+const EC={azules:'#2D8CFF',verdes:'#18B66A',castaños:'#7B4A26',negros:'#1E1B1B'};
+const NUMS={12:'doce',13:'trece',14:'catorce',15:'quince',16:'dieciséis',70:'setenta'};
+const PEOPLE=[
+  {n:'Ana',g:'f',age:14,style:'long',len:'largo',type:'lacio',col:'rubio',eyes:'azules',hood:'#FF3D7F'},
+  {n:'Carlos',g:'m',age:15,style:'short',len:'corto',type:'lacio',col:'castaño',eyes:'verdes',hood:'#2D8CFF'},
+  {n:'Sofía',g:'f',age:13,style:'longcurly',len:'largo',type:'rizado',col:'pelirrojo',eyes:'castaños',hood:'#00C2A8'},
+  {n:'Luis',g:'m',age:70,style:'bald',col:'gris',eyes:'castaños',hood:'#5B5A86',bald:1},
+  {n:'Mateo',g:'m',age:12,style:'curly',len:'corto',type:'rizado',col:'negro',eyes:'negros',hood:'#FF8A00'},
+  {n:'Valeria',g:'f',age:16,style:'long',len:'largo',type:'lacio',col:'negro',eyes:'castaños',hood:'#6C3BFF'},
+  {n:'Diego',g:'m',age:13,style:'short',len:'corto',type:'lacio',col:'rubio',eyes:'azules',hood:'#18B66A'},
+  {n:'Elena',g:'f',age:15,style:'curly',len:'corto',type:'rizado',col:'castaño',eyes:'verdes',hood:'#FFD23F'}
+];
+const skinFor=['#F2C9A0','#E0B08A','#C68B5E','#8D5A3B'];
+PEOPLE.forEach((p,i)=>{p.c={skin:skinFor[i%4],hair:HC[p.col],hood:p.hood,pants:'#2D4A8A',shoe:'#1E1B4B',style:p.style,eye:EC[p.eyes]};});
+function describe(p){
+  const he=p.g==='f'?'Ella':'Él';let hair;
+  if(p.bald)hair='Es calvo.';
+  else if(p.col==='pelirrojo')hair=`Es ${p.g==='f'?'pelirroja':'pelirrojo'} y tiene el pelo ${p.len} y ${p.type}.`;
+  else hair=`Tiene el pelo ${p.len}, ${p.type} y ${p.col}.`;
+  return `${he} se llama ${p.n}. Tiene ${NUMS[p.age]} años. ${hair} Tiene los ojos ${p.eyes}.`;
+}
+function describeHidden(p){return describe(p).replace(/^(Él|Ella) se llama \S+\. /,'');}
+let qeRound=0,qeTarget=null,qeMode='leer',qeLock=false,qeSet=[];
+function loadQe(){
+  hideTags($('#qeTags'));qeLock=false;$('#qeModel').classList.remove('on');
+  qeSet=shuffle(PEOPLE).slice(0,4);qeTarget=pick(qeSet);qeMode=qeRound%2===0?'leer':'hablar';
+  $('#qeCount').textContent=`Ronda ${qeRound+1}`;
+  $('#lineup').innerHTML=qeSet.map((p,i)=>`<div class="person" data-i="${i}"><div class="nico" id="qp${i}"></div><div class="pn">${qeMode==='hablar'&&p===qeTarget?p.n:'¿?'}</div></div>`).join('');
+  qeSet.forEach((p,i)=>makeChar($('#qp'+i),p.c));
+  if(qeMode==='leer'){
+    $('#qeMode').textContent='📖 LEE Y TOCA';$('#qeDesc').innerHTML=`¿Quién es? <span class="a">${describeHidden(qeTarget)}</span>`;$('#qeTeacher').style.display='none';
+    $$('#lineup .person').forEach(el=>el.onclick=()=>{
+      if(qeLock)return;qeLock=true;const p=qeSet[+el.dataset.i];const ok=p===qeTarget;
+      el.classList.add(ok?'right':'wrong');react($('#qp'+el.dataset.i),ok?'love':'confused',2200,ok?`¡Sí, soy ${p.n}!`:'¡No soy yo!');
+      if(!ok){const ti=qeSet.indexOf(qeTarget);$$('#lineup .person')[ti].classList.add('right');}
+      $$('#lineup .pn').forEach((x,i)=>x.textContent=qeSet[i].n);
+      log('E',ok,`Lectura: ${describeHidden(qeTarget)}`,ok?'':'vocab',describe(qeTarget));
+    });
+  } else {
+    $('#qeMode').textContent='🗣️ DESCRÍBELO TÚ';const ti=qeSet.indexOf(qeTarget);
+    $$('#lineup .person')[ti].classList.add('pick');
+    $('#qeDesc').innerHTML=`Describe a <b>${qeTarget.n}</b>: nombre, edad (${qeTarget.age}), pelo y ojos.`;$('#qeModel').textContent=describe(qeTarget);$('#qeTeacher').style.display='flex';
+    $$('#lineup .person').forEach(el=>el.onclick=null);
+  }
+}
+$('#qeShow').onclick=()=>{$('#qeModel').classList.add('on');say(describe(qeTarget));};
+$('#qeOk').onclick=()=>{if(qeLock)return;qeLock=true;const ti=qeSet.indexOf(qeTarget);log('E',true,`Describe a ${qeTarget.n}`,'',describe(qeTarget));react($('#qp'+ti),'love',2200,'¡Así soy yo!');};
+$('#qeNo').onclick=()=>{if(qeLock)return;qeLock=true;const ti=qeSet.indexOf(qeTarget);const entry={area:'E',ok:false,item:`Describe a ${qeTarget.n}`,tag:'',model:describe(qeTarget),slide:'¿Quién es?'};LOG.push(entry);react($('#qp'+ti),'sad',2200,'¡Yo no soy así!');$('#qeModel').classList.add('on');say(describe(qeTarget));tagRow($('#qeTags'),t=>entry.tag=t);};
+$('#qeNext').onclick=()=>{qeRound++;loadQe();};
+loadQe();
+
+/* ================= 7 · carrera ================= */
+const RPERS=[['yo','Yo',0],['tú','Tú',1],['mi mamá','Mi mamá',2],['Nico','Nico',2],['mi hermana','Mi hermana',2],['Lucía','Lucía',2]];
+const RCONJ={comer:['como','comes','come'],beber:['bebo','bebes','bebe'],preparar:['preparo','preparas','prepara'],cocinar:['cocino','cocinas','cocina']};
+const RFOOD=[['🌮','tacos','los tacos',1],['🍕','pizza','la pizza',0],['🍗','pollo','el pollo',0],['🍚','arroz','el arroz',0],['🐟','pescado','el pescado',0],['🥗','una ensalada','la ensalada',0],['🍲','sopa','la sopa',0],['🥪','un sándwich','los sándwiches',1],['🍟','papas fritas','las papas fritas',1],['🍦','helado','el helado',0],['🥦','brócoli','el brócoli',0],['🍓','frutas','las frutas',1],['🫘','frijoles','los frijoles',1],['🍔','una hamburguesa','las hamburguesas',1]];
+const RDRINK=[['🥛','leche','la leche',0],['💧','agua','el agua',0],['🍋','limonada','la limonada',0],['☕','café','el café',0],['🍵','una taza de té','el té',0],['🧃','jugo de naranja','el jugo de naranja',0],['🥤','soda','la soda',0]];
+const RCOOK=['tacos','pizza','pollo','arroz','pescado','una ensalada','sopa','un sándwich','una hamburguesa','limonada','café','una taza de té'];
+let rc=null,rcN=0,rcL=0,rcDone=false,rcLock=false;
+function riderSVG(c,col){return `<svg viewBox="0 0 120 90"><g class="wheel"><circle cx="28" cy="68" r="17" fill="none" stroke="#1E1B4B" stroke-width="5"/><line x1="11" y1="68" x2="45" y2="68" stroke="#888" stroke-width="2"/></g><g class="wheel"><circle cx="92" cy="68" r="17" fill="none" stroke="#1E1B4B" stroke-width="5"/><line x1="75" y1="68" x2="109" y2="68" stroke="#888" stroke-width="2"/></g><path d="M28 68 L50 40 L80 40 L92 68 M50 40 L60 68 L80 40" stroke="${col}" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M60 40 L56 24 M56 24 L74 30" stroke="${c.hood}" stroke-width="9" stroke-linecap="round"/><circle cx="56" cy="12" r="11" fill="${c.skin}"/><path d="M45 10 Q46 0 56 0 Q66 0 67 10 Q60 6 56 7 Q50 6 45 10Z" fill="${c.hair}"/><circle cx="60" cy="12" r="1.8" fill="#1E1B4B"/><path class="smile" d="M55 17 q4 3 8 0" stroke="#7A2E2E" stroke-width="2" fill="none"/></svg>`;}
+function buildRace(){
+  $('#race').innerHTML=`<div class="lane" style="top:44%"></div><div class="lane" style="top:70%"></div><div class="finish"></div>
+  <div class="rider" id="rN" style="top:30%;left:8%">${riderSVG(NICO,'#6C3BFF')}<div class="f" style="text-align:center;font-weight:700">Nico</div></div>
+  <div class="rider" id="rL" style="top:56%;left:8%">${riderSVG(LUCIA,'#FF8A00')}<div class="f" style="text-align:center;font-weight:700">Lucía</div></div>`;
+}
+const GOAL=6;
+function posR(){ $('#rN').style.left=(8+rcN*(80/GOAL))+'%';$('#rL').style.left=(8+rcL*(80/GOAL))+'%';$('#rcScore').textContent=`Nico ${rcN} · Lucía ${rcL} · meta ${GOAL}`;}
+function genRc(keep){
+  const p=pick(RPERS);const v=pick(['comer','beber','preparar','cocinar','gustar','gustar']);let item,ans;const neg=Math.random()<.2;
+  if(v==='comer')item=pick(RFOOD);else if(v==='beber')item=pick(RDRINK);else if(v==='gustar')item=pick([...RFOOD,...RDRINK]);else item=pick([...RFOOD,...RDRINK].filter(x=>RCOOK.includes(x[1])));
+  if(v==='gustar'){const g=item[3]?'gustan':'gusta';ans=p[2]===0?`${neg?'No me':'Me'} ${g} ${item[2]}.`:p[2]===1?`${neg?'No te':'Te'} ${g} ${item[2]}.`:`A ${p[0]} ${neg?'no ':''}le ${g} ${item[2]}.`;}
+  else ans=`${p[1]}${neg?' no':''} ${RCONJ[v][p[2]]} ${item[1]}.`;
+  const html=`<span class="chip p">${p[0]}</span><span class="plus">+</span><span class="chip v">${neg?'no ':''}${v}</span><span class="plus">+</span><span class="chip o">${item[0]} ${item[2]}</span>`;
+  rc={ans,area:v==='gustar'?'D':(p[2]===2?'K':'F')};$('#rcChips').innerHTML=html;$('#rcAns').textContent=ans;$('#rcAns').classList.remove('on');if(!keep)hideTags($('#rcTags'));
+}
+function startRace(){rcN=0;rcL=0;rcDone=false;buildRace();posR();genRc();}
+function raceEnd(){rcDone=true;const win=rcN>=GOAL;$('#rcChips').innerHTML=`<span class="huge">${win?'🏆 ¡Ganó Nico!':'Ganó Lucía… ¡revancha!'}</span> <button class="btn go" id="rcAgain">Otra carrera</button>`;$('#rcAgain').onclick=startRace;if(win)confetti(80);}
+$('#rcShow').onclick=()=>{$('#rcAns').classList.add('on');say(rc.ans);};
+$('#rcOk').onclick=()=>{if(rcDone||rcLock)return;hideTags($('#rcTags'));rcLock=true;setTimeout(()=>rcLock=false,900);log(rc.area,true,rc.ans,'',rc.ans);rcN++;const r=$('#rN');r.classList.remove('boost');void r.offsetWidth;r.classList.add('boost');posR();const pf=document.createElement('div');pf.className='puff';pf.textContent='💨';pf.style.left=`calc(${r.style.left} - 70px)`;pf.style.top='36%';$('#race').appendChild(pf);setTimeout(()=>pf.remove(),900);say(rc.ans);
+  if(rcN>=GOAL){setTimeout(raceEnd,800);return;}setTimeout(genRc,900);};
+$('#rcNo').onclick=()=>{if(rcDone||rcLock)return;const entry={area:rc.area,ok:false,item:rc.ans,tag:'',model:rc.ans,slide:'La carrera'};LOG.push(entry);rcL++;const r=$('#rN');r.classList.remove('flat');void r.offsetWidth;r.classList.add('flat','stop');setTimeout(()=>r.classList.remove('stop'),900);
+  const pf=document.createElement('div');pf.className='puff';pf.textContent='💥';pf.style.left=r.style.left;pf.style.top='40%';$('#race').appendChild(pf);setTimeout(()=>pf.remove(),900);
+  posR();$('#rcAns').classList.add('on');say(rc.ans);tagRow($('#rcTags'),t=>{entry.tag=t;});rcLock=true;setTimeout(()=>{rcLock=false;if(rcL<GOAL)genRc(true);},2600);
+  if(rcL>=GOAL){setTimeout(raceEnd,800);}};
+startRace();
+
+/* ================= 8 · entrevista a Lucía ================= */
+makeChar($('#nLucia'),LUCIA);
+const IV=[
+  ['👋','cómo está','¿Cómo estás?','Estoy muy bien, gracias. ¿Y tú?','Hoy: muy bien'],
+  ['🪪','cómo se llama','¿Cómo te llamas?','Me llamo Lucía. ¡Mucho gusto!','Nombre: Lucía'],
+  ['🎂','su edad','¿Cuántos años tienes?','Tengo catorce años.','Edad: 14'],
+  ['💇','cómo es su pelo','¿Cómo es tu pelo?','Mi pelo es largo, negro y lacio.','Pelo: largo, negro, lacio'],
+  ['👁️','de qué color son sus ojos','¿De qué color son tus ojos?','Mis ojos son castaños.','Ojos: castaños'],
+  ['🍽️','qué come normalmente','¿Qué comes normalmente?','Normalmente, como arroz con pollo y vegetales.','Come: arroz con pollo'],
+  ['🥤','qué bebe','¿Qué bebes?','Bebo agua y limonada.','Bebe: agua, limonada'],
+  ['👩‍🍳','qué prepara','¿Qué preparas?','Preparo tacos con salsa.','Prepara: tacos'],
+  ['😋','qué le gusta','¿Qué te gusta?','Me gustan las papas fritas y me gusta el helado.','Le gusta: papas fritas, helado'],
+  ['🤢','qué no le gusta','¿Qué no te gusta?','No me gusta el pescado.','No le gusta: pescado'],
+  ['👦','qué le gusta a su hermano','¿Qué le gusta a tu hermano?','A mi hermano le gustan las hamburguesas.','Hermano: hamburguesas'],
+  ['🍔','si tiene hambre','¿Tienes hambre?','¡Sí, tengo mucha hambre!','Ahora: tiene hambre'],
+  ['🏊','si nada en la piscina','¿Nadas en la piscina?','Sí, nado en la piscina con mis amigos.','Piscina: sí']
+];
+let ivI=0,ivDone=false;
+$('#ivProfile').innerHTML=IV.map((x,i)=>`<span id="pf${i}">○ ${x[1]}</span>`).join('');
+function loadIv(){const x=IV[ivI];ivDone=false;$('#ivIco').textContent=x[0];$('#ivWhat').textContent=x[1];$('#ivModel').textContent=x[2];$('#ivModel').classList.remove('on');hideTags($('#ivTags'));}
+$('#ivShow').onclick=()=>{$('#ivModel').classList.add('on');say(IV[ivI][2]);};
+$('#ivOk').onclick=()=>{if(ivDone)return;ivDone=true;const x=IV[ivI];log('B',true,`Pregunta a Lucía: ${x[1]}`,'',x[2]);react($('#nLucia'),'love',3200,x[3]);say(x[3],1.35);$('#pf'+ivI).classList.add('got');$('#pf'+ivI).textContent='● '+x[4];};
+$('#ivNo').onclick=()=>{const x=IV[ivI];const entry={area:'B',ok:false,item:`Pregunta a Lucía: ${x[1]}`,tag:'',model:x[2],slide:'Entrevista a Lucía'};LOG.push(entry);react($('#nLucia'),'confused',2400,'¿Qué? No entiendo…');say('¿Qué? No entiendo.',1.35);tagRow($('#ivTags'),t=>entry.tag=t);};
+$('#ivNext').onclick=()=>{ivI=(ivI+1)%IV.length;loadIv();};
+loadIv();
+
+/* ================= 9 · globo (examen online) ================= */
+const FILL=[
+  ['Me','gustan','las papas fritas.','','D'],['Me','gusta','el helado.','','D'],['A mi papá','le','gusta el café.','','D'],
+  ['¿Qué','bebes','tú? — Bebo limonada.','(beber)','B'],['Yo','preparo','una ensalada.','(preparar)','F'],['Mi abuela','cocina','pescado.','(cocinar)','K'],
+  ['Tengo','hambre',': una hamburguesa, por favor.','(hungry)','C'],['Mi pelo es largo y','rizado','.','(curly)','E'],['Mis ojos son','castaños','.','(brown)','E'],
+  ['Me gusta el','brócoli','.','(broccoli)','F'],['Como un','sándwich','.','(sandwich)','F'],['Bebo una taza de','té','.','(tea)','F'],
+  ['¿','Cuántos','años tienes?','','J'],['¿Cómo','estás','? — Estoy más o menos.','(estar)','H'],['Mi abuelo no tiene pelo: es','calvo','.','(bald)','E'],
+  ['Muchas','gracias','por la limonada.','','H']
+];
+function renderFill(){$('#fill').innerHTML=FILL.map((f,i)=>`<div class="line"><span>${f[0]}</span><input data-i="${i}" autocomplete="off" spellcheck="false" aria-label="hueco ${i+1}"><span>${f[2]}</span><span class="hint">${f[3]}</span><span class="msg" id="fm${i}"></span></div>`).join('');$('#fillScore').textContent='';}
+function buildBalloon(){
+  $('#balloon').innerHTML=`<div class="alt" id="balAlt">0 m</div>${[...Array(5)].map((_,i)=>`<div class="cl" style="left:${(i*37)%80}%;top:${8+i*16}%;animation-delay:-${i*1.3}s"></div>`).join('')}
+  <div class="bal" id="bal"><svg viewBox="0 0 150 220"><path d="M75 6 C20 6 8 60 30 100 C44 124 60 136 66 150 L84 150 C90 136 106 124 120 100 C142 60 130 6 75 6Z" fill="#FF3D7F"/><path d="M75 6 C55 6 48 60 56 100 C62 124 68 138 70 150 L80 150 C82 138 88 124 94 100 C102 60 95 6 75 6Z" fill="#FFD23F"/><path d="M66 150 L58 178 M84 150 L92 178" stroke="#7A4A16" stroke-width="2"/><rect x="54" y="176" width="42" height="28" rx="6" fill="#C7893F" stroke="#7A4A16" stroke-width="3"/><circle cx="75" cy="166" r="11" fill="#F2C9A0"/><path d="M64 164 Q65 152 75 152 Q86 152 86 164 Q80 158 75 159 Q69 158 64 164Z" fill="#3B2A20"/><circle cx="71" cy="166" r="1.8" fill="#1E1B4B"/><circle cx="79" cy="166" r="1.8" fill="#1E1B4B"/><path id="balMouth" d="M71 171 q4 3 8 0" stroke="#7A2E2E" stroke-width="2" fill="none"/></svg></div>`;
+}
+renderFill();buildBalloon();let fillLogged=false;
+$('#fillCheck').onclick=()=>{
+  let ok=0,miss=0;
+  $$('#fill input').forEach(inp=>{
+    const i=+inp.dataset.i,want=FILL[i][1],got=inp.value.trim();inp.classList.remove('ok','no','almost');$('#fm'+i).textContent='';let res;
+    if(!got)res='vacío';
+    else if(got===want){res='ok';}
+    
+    else if(got.toLowerCase()===want.toLowerCase()){res='ok';}
+    else if(strip(got.toLowerCase())===strip(want.toLowerCase())){res='tilde';}
+    else res='mal';
+    if(res==='ok'){inp.classList.add('ok');ok++;}
+    else if(res==='mayúscula'){inp.classList.add('almost');$('#fm'+i).textContent='los meses van con minúscula';miss++;}
+    else if(res==='tilde'){inp.classList.add('almost');$('#fm'+i).textContent='falta la tilde';miss++;}
+    else if(res==='mal'){inp.classList.add('no');miss++;}
+    if(!fillLogged){
+      const full=`${FILL[i][0]} ${want} ${FILL[i][2]}`.replace('¿ ','¿').replace(/\s+([.,:])/g,'$1');
+      if(res==='ok')log(FILL[i][4],true,`Escrito: ${full}`,'',full);
+      else if(res==='tilde'||res==='mayúscula')log('J',false,`Escrito: «${got}» por «${want}»`,res,full);
+      else if(res==='mal')log(FILL[i][4],false,`Escrito: «${got}» por «${want}»`,'vocab',full);
+    }
+  });
+  if(!fillLogged)toast('Resultados anotados');fillLogged=true;
+  $('#fillScore').textContent=`${ok} / ${FILL.length}`;
+  const h=4+ok/FILL.length*72;$('#bal').style.bottom=h+'%';$('#balAlt').textContent=`${ok*100} m`;
+  $('#balMouth').setAttribute('d',ok>=FILL.length*.7?'M69 170 q6 6 12 0':'M70 173 q5 -4 10 0');
+  if(ok===FILL.length)confetti(80);
+};
+$('#fillReset').onclick=()=>{renderFill();$('#bal').style.bottom='4%';$('#balAlt').textContent='0 m';};
+$('#fill').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const ins=$$('#fill input');const i=ins.indexOf(e.target);if(i<ins.length-1)ins[i+1].focus();else $('#fillCheck').click();}});
+
+/* ================= 10 · relámpago con vidas ================= */
+makeChar($('#nFlash'),NICO);
+const FL=[
+  ['¿Cómo estás?','U3','R','H','Estoy bien, gracias. ¿Y tú?'],['¿Cómo te llamas?','U3','R','H','Me llamo Leo. ¡Mucho gusto!'],
+  ['¿Cuántos años tienes?','U3','R','C','Tengo trece años.'],['¿Cómo es tu pelo?','U3','R','E','Mi pelo es corto, lacio y castaño.'],
+  ['¿De qué color son tus ojos?','U3','R','E','Mis ojos son castaños.'],['¿Qué comes normalmente?','U3','R','F','Normalmente, como pollo y arroz.'],
+  ['¿Qué bebes cuando tienes sed?','U3','R','F','Cuando tengo sed, bebo agua.'],['¿Qué preparas en casa?','U3','R','F','Preparo sándwiches.'],
+  ['¿Qué te gusta?','U3','R','D','Me gusta la pizza y me gustan los tacos.'],['¿Qué no te gusta?','U3','R','D','No me gustan los frijoles.'],
+  ['¿Qué le gusta a tu mamá?','U3','R','D','A mi mamá le gusta el café.'],['¿Qué cocina tu papá?','U3','R','K','Mi papá cocina pescado.'],
+  ['¿Tienes hambre ahora?','U3','R','C','Sí, tengo hambre.'],['¿Cómo se llama tu mejor amigo?','U3','R','K','Mi mejor amigo se llama Jorge.'],
+  ['Pregúntame qué me gusta.','U3','P','B','¿Qué te gusta?'],['Pregúntame qué bebo.','U3','P','B','¿Qué bebes?'],
+  ['Pregúntame cómo me llamo.','U3','P','B','¿Cómo te llamas?'],['Pregúntame si tengo sed.','U3','P','B','¿Tienes sed?'],
+  ['Pregúntame qué le gusta a mi hermano.','U3','P','B','¿Qué le gusta a tu hermano?'],['Pregúntame de qué color son mis ojos.','U3','P','B','¿De qué color son tus ojos?']
+];
+let flL=[],flI=0,flT=null,lives=3,stars=0,flLock=false;
+function hud(){$('#flLives').innerHTML=[0,1,2].map(i=>`<span class="${i<lives?'':'lost'}">❤️</span>`).join('');$('#flStars').textContent=`⭐ ${stars}`;}
+function startFl(){flL=shuffle(FL);flI=0;lives=3;stars=0;hud();loadFl();}
+function loadFl(){
+  clearInterval(flT);hideTags($('#flTags'));flLock=false;
+  if(flI>=flL.length){$('#flQ').textContent=`¡Fin! ⭐ ${stars}`;$('#flCount').textContent='';$('#flUnit').textContent='';$('#flType').textContent='';$('#flNext').textContent='Otra vez ↺';react($('#nFlash'),'happy',3000);return;}
+  $('#flNext').textContent='Siguiente →';const q=flL[flI];$('#flCount').textContent=`${flI+1} / ${flL.length}`;
+  $('#flUnit').textContent='UNIDAD '+q[1].slice(1);$('#flUnit').style.background={U2:'#2D8CFF',U3:'#FF8A00',U4:'#00C2A8'}[q[1]];
+  $('#flType').textContent=q[2]==='P'?'PREGUNTA TÚ':'RESPONDE';$('#flType').style.background=q[2]==='P'?'#6C3BFF':'#5B5A86';
+  $('#flQ').textContent=q[0];$('#flModel').textContent=q[4];$('#flModel').classList.remove('on');
+  let t=0;$('#flPace').style.width='0';flT=setInterval(()=>{t+=.1;$('#flPace').style.width=Math.min(100,t/8*100)+'%';if(t>=8)clearInterval(flT);},100);
+}
+function coinFx(txt){const c=document.createElement('div');c.className='coin';c.textContent=txt;c.style.left='50%';c.style.top='10%';$('#flStage').appendChild(c);setTimeout(()=>c.remove(),1000);}
+$('#flShow').onclick=()=>{if(!flL[flI])return;$('#flModel').classList.add('on');say(flL[flI][4]);};
+$('#flOk').onclick=()=>{if(flLock||!flL[flI])return;flLock=true;const q=flL[flI];log(q[3],true,`[${q[1]}] ${q[0]}`,'',q[4]);stars++;hud();coinFx('⭐');react($('#nFlash'),'happy',1400,pick(['¡Sí!','¡Genial!','¡Eso!']));};
+$('#flNo').onclick=()=>{if(flLock||!flL[flI])return;flLock=true;const q=flL[flI];const entry={area:q[3],ok:false,item:`[${q[1]}] ${q[0]}`,tag:'',model:q[4],slide:'Relámpago con vidas'};LOG.push(entry);
+  lives--;hud();coinFx('💔');react($('#nFlash'),lives>0?'wet':'sad',2200,lives>0?'¡Ay!':'Sin vidas… ¡pero seguimos!');$('#flModel').classList.add('on');say(q[4]);tagRow($('#flTags'),t=>entry.tag=t);
+  if(lives<=0){setTimeout(()=>{lives=3;hud();toast('Nico recupera las vidas');},2400);}};
+$('#flNext').onclick=()=>{if(flI>=flL.length){startFl();return;}flI++;loadFl();};
+startFl();
+
+/* ================= 11 · postal ================= */
+makeChar($('#nPost'),NICO);
+const REQ=[
+  ['saludo',/\b(hola|buenos|buenas)\b/i],['tu nombre',/me llamo/i],['tu edad',/tengo\s+\S+\s+años/i],
+  ['tu pelo',/\bpelo\b/i],['tus ojos',/\bojos\b/i],['me gusta + una cosa',/me gusta\s+(el|la)\b/i],['me gustan + muchas',/me gustan\s+(los|las)\b/i],
+  ['qué comes o bebes',/\b(como|bebo|preparo|cocino)\b/i],['una pregunta para Nico',/¿[^?]+\?/],['despedida',/adi[oó]s|hasta luego/i]
+];
+$('#wReq').innerHTML=REQ.map((r,i)=>`<span id="rq${i}">${r[0]}</span>`).join('');
+$('#wText').addEventListener('input',()=>{const t=$('#wText').value;$('#wWords').textContent=`${t.trim()?t.trim().split(/\s+/).length:0} PALABRAS`;REQ.forEach((r,i)=>$('#rq'+i).classList.toggle('done',r[1].test(t)));});
+const WERR=[
+  [/\bgusta\s+(los|las)\s+[a-záéíóúñ]+/gi,'muchas cosas → gustan','D'],
+  [/\bgustan\s+(el|la)\s+[a-záéíóúñ]+/gi,'una cosa → gusta','D'],
+  [/\bme no gusta/gi,'el “no” va delante: no me gusta','D'],
+  [/\b(soy|estoy)\s+(\d+|doce|trece|catorce|quince)\b/gi,'la edad va con tengo','C'],
+  [/\b(estoy|soy)\s+(hambre|sed)\b/gi,'tengo hambre / tengo sed','C'],
+  [/\bpelo\s+es\s+[a-záéíóúñ]*a\b/gi,'pelo es masculino: largo, corto, rizado','E'],
+  [/\bojos\s+es\b/gi,'ojos → son','E'],[/\bpelo\s+caf[eé]\b/gi,'el pelo es castaño','E'],
+  [/\byo\s+(come|bebe|prepara|cocina)\b/gi,'yo → -o (como, bebo…)','F'],
+  [/¿\s*(c[oó]mo|qu[eé]|cu[aá]ndo|cu[aá]l)\s+(tu|tus|mi|mis)\s+[a-záéíóúñ]+\s+(es|son)\b/gi,'imanes: el verbo va pegado (¿Cómo es tu pelo?)','B'],
+  [/¿\s*(que|como|cuantos|cual)\b/gi,'la palabra de pregunta lleva tilde','J'],
+  [/\b(brocoli|sandwich|jalapeno|cafe)\b/gi,'falta tilde o ñ','J']
+];
+$('#wCheck').onclick=()=>{
+  const t=$('#wText').value.trim();if(!t){$('#wOut').innerHTML='<div class="err">Escribe primero.</div>';return;}
+  const found=[];WERR.forEach(([re,msg,area])=>{const m=t.match(re);if(m)m.forEach(x=>found.push([x,msg,area]));});
+  const done=REQ.filter(r=>r[1].test(t)).length;
+  $('#wOut').innerHTML=(found.length?found.map(f=>`<div class="err">«${f[0]}» → ${f[1]}</div>`).join(''):'<div class="good">¡Ningún error de los de hoy! 🎉</div>')+`<div class="${done>=6?'good':'err'}">${done} de ${REQ.length} elementos.</div>`;
+  react($('#nPost'),found.length?'confused':'happy',2200,found.length?'Mmm… revisa':'¡Me encanta!');if(!found.length&&done>=6)confetti(50);
+  if(!$('#wText').dataset.logged){found.forEach(f=>{log(f[2],false,`Postal: escribió «${f[0]}»`,({J:'tilde',B:'orden',E:'vocab'}[f[2]]||'verbo'),'');LOG[LOG.length-1].hint=f[1];});if(!found.length)log('J',true,'Postal sin errores de hoy');$('#wText').dataset.logged='1';}
+};
+$('#wRead').onclick=()=>{const t=$('#wText').value.trim();if(t){say(t);react($('#nPost'),'happy',2500);}};
+
+/* ================= 12 · cierre, informe y descarga ================= */
+makeChar($('#nEnd'),NICO);
+$('#rLevel').innerHTML=[1,2,3,4,5].map(n=>`<button class="btn" data-l="${n}">${n}</button>`).join('');
+$$('#rLevel button').forEach(b=>b.onclick=()=>{level=+b.dataset.l;$$('#rLevel button').forEach(x=>x.classList.toggle('on',x===b));buildReport();});
+function stats(){const s={};Object.keys(AREAS).forEach(k=>s[k]={ok:0,no:0,fails:[],oks:[]});LOG.forEach(e=>{const x=s[e.area];if(!x)return;if(e.ok){x.ok++;x.oks.push(e);}else{x.no++;x.fails.push(e);}});return s;}
+function renderAreas(){
+  const s=stats();
+  $('#areas').innerHTML=Object.keys(AREAS).filter(k=>s[k].ok+s[k].no>0).map(k=>{const t=s[k].ok+s[k].no;return `<div class="area"><span>${AREAS[k]}</span><div class="barw"><i class="g" style="width:0" data-w="${s[k].ok/t*100}"></i><i class="r" style="width:0" data-w="${s[k].no/t*100}"></i></div><span class="num">${s[k].ok}/${t}</span></div>`;}).join('')||'<p class="lead">Todavía no hay marcas.</p>';
+  requestAnimationFrame(()=>setTimeout(()=>$$('#areas .barw i').forEach(i=>i.style.width=i.dataset.w+'%'),60));
+}
+const name=()=>$('#sName').value.trim();
+function buildReport(){
+  const s=stats(),L=[];
+  L.push('=== INFORME SESIÓN 7 (PRÁCTICA AUTÓNOMA, SIN PROFESORA) · ESPAÑOL (repaso unidad 3: comida, gusta/gustan, descripción, saludos + preguntas) ===');
+  L.push(`Alumno: ${name()||'(sin nombre)'} · Fecha: ${new Date().toLocaleDateString('es-MX')} · Tiempo de clase: ${fmt(secs)}`);
+  L.push(`Autoevaluación del alumno (1-5): ${level||'(sin marcar)'}`);
+  L.push(`Diapositivas vistas: ${[...seen].sort((a,b)=>a-b).map(i=>slides[i].dataset.name).join(', ')}`);
+  const ns=slides.map((x,i)=>i).filter(i=>!seen.has(i)).map(i=>slides[i].dataset.name);if(ns.length)L.push(`No se vieron: ${ns.join(', ')}`);
+  L.push(`Juegos: puente ${brPos}/${NPL} tablas · plato de Nico ${dnI}/${DN.length} · ¿quién es? ${qeRound+1} rondas · carrera Nico ${rcN}-${rcL} Lucía · relámpago ⭐${stars}`);
+  L.push('','--- RESULTADOS POR ÁREA (bien / total) ---');
+  const rows=Object.keys(AREAS).filter(k=>s[k].ok+s[k].no>0).map(k=>({k,t:s[k].ok+s[k].no,p:Math.round(s[k].ok/(s[k].ok+s[k].no)*100)})).sort((a,b)=>a.p-b.p);
+  rows.forEach(r=>L.push(`${String(r.p).padStart(3)}%  ${s[r.k].ok}/${r.t}  ${AREAS[r.k]}`));if(!rows.length)L.push('(sin marcas)');
+  L.push('','Puntos fuertes: '+(rows.filter(r=>r.p>=80&&r.t>=3).map(r=>AREAS[r.k]).join('; ')||'—'));
+  L.push('A reforzar: '+(rows.filter(r=>r.p<60).map(r=>AREAS[r.k]).join('; ')||'—'));
+  const tc={};LOG.filter(e=>!e.ok).forEach(e=>{tc[e.tag||'sin etiqueta']=(tc[e.tag||'sin etiqueta']||0)+1;});
+  L.push('Tipos de fallo: '+(Object.entries(tc).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`${t} ×${n}`).join(', ')||'—'));
+  L.push('','--- FALLOS CONCRETOS ---');
+  Object.keys(AREAS).forEach(k=>{if(!s[k].fails.length)return;L.push(`[${AREAS[k]}]`);s[k].fails.forEach(e=>L.push(`  - ${e.item}${e.hint?' → '+e.hint:''}${e.tag?'  ('+e.tag+')':''}${e.model&&!e.item.includes(e.model)?'  → correcto: '+e.model:''}  · ${e.slide}`));});
+  if(!LOG.some(e=>!e.ok))L.push('(ninguno marcado)');
+  const wt=$('#wText').value.trim();if(wt)L.push('','--- PRESENTACIÓN QUE ESCRIBIÓ ---',wt);
+  if(NOTES.length){L.push('','--- NOTAS DURANTE LA CLASE ---');NOTES.forEach(n=>L.push('  '+n));}
+  L.push('','--- COMENTARIO DEL ALUMNO ---',$('#rNotes').value.trim()||'(ninguna)','','Petición: prepara la siguiente clase según este informe.');
+  $('#report').value=L.join('\n');return $('#report').value;
+}
+$('#rNotes').addEventListener('input',buildReport);
+function download(fn,content,type){const b=new Blob([content],{type});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fn;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
+$('#rCopy').onclick=async()=>{const t=buildReport();try{await navigator.clipboard.writeText(t);toast('Copiado. Pégalo en el chat con Claude.');}catch(e){$('#report').removeAttribute('readonly');$('#report').select();document.execCommand('copy');$('#report').setAttribute('readonly','');toast('Copiado');}};
+$('#rDl').onclick=()=>{download(`informe-practica7-${(name()||'alumno').toLowerCase().replace(/\s+/g,'-')}.txt`,buildReport(),'text/plain;charset=utf-8');toast('Informe descargado');};
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#dlStudent').onclick=()=>{
+  const s=stats();const n=name()||'Alumno';const d=new Date().toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'});
+  const goods=[...new Set(LOG.filter(e=>e.ok&&e.model).map(e=>e.model))].slice(0,20);
+  const fails=LOG.filter(e=>!e.ok);
+  const fix=[...new Map(fails.map(e=>[e.model||e.item+(e.hint||''),e])).values()].slice(0,20);
+  const rows=Object.keys(AREAS).filter(k=>s[k].ok+s[k].no>0).map(k=>{const t=s[k].ok+s[k].no,p=Math.round(s[k].ok/t*100);return `<tr><td>${AREAS[k]}</td><td><div class="b"><i style="width:${p}%"></i></div></td><td>${s[k].ok}/${t}</td></tr>`;}).join('');
+  const html=`<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mi resumen · Sesión 7 · ${esc(n)}</title>
+<style>body{font-family:system-ui,'Segoe UI',sans-serif;color:#1E1B4B;max-width:820px;margin:0 auto;padding:24px;background:#F6F4FF}h1{font-size:30px;margin:0}h2{margin:26px 0 8px;color:#6C3BFF}.card{background:#fff;border-radius:18px;padding:16px 20px;margin:12px 0;box-shadow:0 4px 0 #E4E2F5}.rule{font-size:20px;font-weight:700;margin:6px 0}.q{color:#2D8CFF}.a{color:#FF8A00}.ok{color:#18B66A}.no{color:#F0384A;text-decoration:line-through}table{width:100%;border-collapse:collapse}td{padding:6px;border-bottom:1px solid #eee;font-size:15px}td:nth-child(2){width:40%}.b{background:#eee;border-radius:9px;height:12px;overflow:hidden}.b i{display:block;height:100%;background:#18B66A}li{margin:4px 0;font-size:17px}.tag{display:inline-block;background:#FFD23F;border-radius:999px;padding:2px 10px;font-weight:700;font-size:13px}pre{white-space:pre-wrap;font-family:inherit;font-size:17px}@media print{body{background:#fff}.card{box-shadow:none;border:1px solid #ddd}}</style></head><body>
+<span class="tag">SESIÓN 7 · ${esc(d)}</span><h1>Mi resumen de español · ${esc(n)}</h1><p>Unidad 3 · Cuida tu salud · Preparación para el examen</p>
+<div class="card"><h2 style="margin-top:0">📌 Las reglas que tengo que recordar</h2>
+<div class="rule">1. <b>Gusta</b> para una cosa, <b>gustan</b> para muchas. <span class="ok">Me gusta la pizza</span> · <span class="ok">Me gustan los tacos</span></div>
+<div class="rule">2. ¿A quién? a mí → <b>me</b> · a ti → <b>te</b> · a él / a ella → <b>le</b>. El “no” delante: <span class="ok">No me gustan los frijoles</span>.</div>
+<div class="rule">3. Verbos: yo <b>como · bebo · preparo · cocino</b> · tú <b>comes · bebes…</b> · él / ella <b>come · bebe · prepara · cocina</b>.</div>
+<div class="rule">4. <b>Tengo</b> trece años · <b>tengo</b> hambre · <b>tengo</b> sed. Pelo: <span class="ok">Mi pelo es corto y castaño</span> · Ojos: <span class="ok">Mis ojos son azules</span>.</div>
+<div class="rule">5. Imanes: <span class="q">¿Qué <u>te gusta</u>? · ¿Cómo <u>es</u> tu pelo? · ¿<u>Tienes</u> hambre?</span></div></div>
+<div class="card"><h2 style="margin-top:0">📊 Cómo me fue hoy</h2><table>${rows||'<tr><td>Sin datos</td></tr>'}</table></div>
+<div class="card"><h2 style="margin-top:0">✅ Frases que dije bien</h2><ul>${goods.map(g=>`<li class="ok">${esc(g)}</li>`).join('')||'<li>—</li>'}</ul></div>
+<div class="card"><h2 style="margin-top:0">🎯 Para practicar antes del examen</h2><ul>${fix.map(e=>`<li>${e.model?`<b class="ok">${esc(e.model)}</b>`:(e.hint?`<b class="ok">${esc(e.hint)}</b>`:esc(e.item))}${e.item.includes('«')?` <span style="color:#5B5A86">(yo puse: ${esc(e.item.match(/«([^»]+)»/)?.[1]||'')})</span>`:''}</li>`).join('')||'<li>¡Nada marcado como error! 🎉</li>'}</ul></div>
+${$('#wText').value.trim()?`<div class="card"><h2 style="margin-top:0">✉️ Mi presentación</h2><pre>${esc($('#wText').value.trim())}</pre></div>`:''}
+<div class="card" style="background:#FFF6D6"><h2 style="margin-top:0">✏️ Tarea</h2><p style="font-size:17px">1) Escribe 6 frases con <b>me gusta</b> y 6 con <b>me gustan</b> (comida y bebida de la unidad).<br>2) Describe a una persona de tu familia: nombre, edad, pelo, ojos, qué come y qué le gusta.<br>3) Escribe 6 preguntas para un compañero (con ¿ ? y tildes).<br>4) Lee en voz alta la lista «Para practicar» dos veces.</p></div>
+<details class="card"><summary style="font-weight:700;cursor:pointer">📨 Informe para la profesora</summary><pre style="font-family:ui-monospace,Menlo,monospace;font-size:13px">${esc(buildReport())}</pre></details><p style="color:#5B5A86;font-size:13px">Envía este archivo a tu profesora. También puedes imprimirlo.</p></body></html>`;
+  download(`mi-resumen-practica7-${n.toLowerCase().replace(/\s+/g,'-')}.html`,html,'text/html;charset=utf-8');toast('Resumen descargado');react($('#nEnd'),'happy',2000,'¡A estudiar!');
+};
+
+
+/* =====================================================================
+   MODO AUTÓNOMO: el micrófono sustituye a las marcas de la profesora
+   ===================================================================== */
+document.body.classList.add('selfmode');
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const norm=t=>t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[¿?¡!.,;:…()]/g,' ').replace(/\s+/g,' ').trim();
+const STOP=['el','la','los','las','un','una','y','a','de','en','con','por','favor'];
+/* compara con el modelo: cuántas palabras clave aparecen y si van en orden */
+function sim(model,heard){
+  const mw=norm(model).split(' ').filter(w=>w&&!STOP.includes(w));const hw=norm(heard).split(' ');
+  let hit=0,pos=-1,ordered=true;
+  mw.forEach(w=>{const i=hw.indexOf(w);if(i>=0){hit++;if(i<pos)ordered=false;pos=Math.max(pos,i);}});
+  return {r:mw.length?hit/mw.length:0,ordered};
+}
+/* errores típicos de la unidad, con su explicación */
+function typical(h){
+  if(/\bgusta (los|las)\b/.test(h))return 'muchas cosas → gustan';
+  if(/\bgustan (el|la)\b/.test(h))return 'una cosa → gusta';
+  if(/\b(soy|estoy) (\d+|doce|trece|catorce|quince)\b/.test(h))return 'la edad va con tengo';
+  if(/\b(estoy|soy) (hambre|sed)\b/.test(h))return 'tengo hambre / tengo sed';
+  if(/\bpelo es \w*a\b/.test(h)&&!/\bpelo es (castana)\b/.test(h))return 'pelo: largo, corto, rizado (masculino)';
+  if(/\bojos es\b/.test(h))return 'ojos → son';
+  if(/\byo (come|bebe|prepara|cocina)\b/.test(h))return 'yo → como, bebo, preparo, cocino';
+  return '';
+}
+const sayCheck=(model,need=.75)=>alts=>{let best={r:0,ordered:true};for(const a of alts){const t=typical(norm(a));if(t)return{ok:false,msg:t};const s=sim(model,a);if(s.r>best.r)best=s;if(s.r>=need&&s.ordered)return{ok:true};}
+  if(best.r>=need&&!best.ordered)return{ok:false,msg:'Orden: recuerda los imanes.'};return{ok:false,msg:'Casi. Escucha el modelo y repite.'};};
+const answerCheck=(keys,min=3)=>alts=>{let short=true;for(const a of alts){const h=norm(a);const t=typical(h);if(t)return{ok:false,msg:t};if(h.split(' ').length<min)continue;short=false;if(keys.some(k=>h.includes(norm(k))))return{ok:true};}
+  return{ok:false,msg:short?'Responde con una frase completa.':'Empieza así: «'+keys[0]+'…»'};};
+
+let activeRec=null;
+function listen(onText,onEnd){
+  if(activeRec){try{activeRec.abort();}catch(e){}}
+  const r=new SR();activeRec=r;r.lang='es-MX';r.interimResults=false;r.maxAlternatives=4;let got=false;
+  r.onresult=e=>{got=true;onText([...e.results[0]].map(a=>a.transcript));};
+  r.onerror=e=>onEnd(e.error);r.onend=()=>{activeRec=null;if(!got)onEnd('no-speech');};
+  speechSynthesis.cancel();r.start();
+}
+let mediaRec=null,chunks=[];
+async function recordToggle(btn,player,onStop){
+  if(mediaRec&&mediaRec.state==='recording'){mediaRec.stop();return;}
+  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});mediaRec=new MediaRecorder(st);chunks=[];
+    mediaRec.ondataavailable=e=>chunks.push(e.data);
+    mediaRec.onstop=()=>{st.getTracks().forEach(t=>t.stop());player.src=URL.createObjectURL(new Blob(chunks));player.style.display='block';btn.classList.remove('rec');btn.textContent='🎙️ Grabar otra vez';onStop&&onStop();};
+    mediaRec.start();btn.classList.add('rec');btn.textContent='⏹ Parar';setTimeout(()=>{if(mediaRec&&mediaRec.state==='recording')mediaRec.stop();},8000);
+  }catch(e){toast('No se puede usar el micrófono');}
+}
+/* componente: 🔊 modelo · 🎙️ habla · comprobación. 1.er fallo = aviso; 2.º fallo = consecuencia en el juego */
+function mic(box,o){
+  box.innerHTML=`<div class="mic ${o.compact?'compact':''}"><div class="row" style="justify-content:center">
+    ${o.hideModel?'':'<button class="btn" data-m="model">🔊 Modelo</button>'}
+    <button class="btn go ${o.compact?'':'lg'}" data-m="rec">🎙️ ${SR?'Habla':'Grabar'}</button></div>
+    <audio controls style="display:none;margin:8px auto 0;width:min(100%,320px)"></audio>
+    <div class="heard"></div><div class="verdict"></div>
+    <div class="row" data-m="self" style="justify-content:center;display:none">
+      <button class="btn ok" data-m="yes">👍 Lo dije bien</button><button class="btn" data-m="no">Repetir</button></div></div>`;
+  const q=k=>box.querySelector(`[data-m="${k}"]`),heard=box.querySelector('.heard'),ver=box.querySelector('.verdict'),pl=box.querySelector('audio');
+  let fails=0,done=false;
+  const pass=()=>{if(done)return;done=true;ver.innerHTML='<span class="okc">✓ ¡Bien!</span>';q('self').style.display='none';o.onPass&&o.onPass();};
+  const fail=(msg)=>{fails++;ver.innerHTML=`<span style="color:var(--orange)">${msg}</span>`;
+    if(fails===2){o.onFail&&o.onFail();}
+    if(fails>=2)q('self').style.display='flex';};
+  if(q('model'))q('model').onclick=()=>say(typeof o.model==='function'?o.model():o.model);
+  q('yes').onclick=()=>{if(!done){if(fails<2&&o.onFail&&!SR){/* sin micro: autoevaluación directa */}pass();}};
+  q('no').onclick=()=>{if(done)return;const m=typeof o.model==='function'?o.model():o.model;ver.textContent='Escucha y repite.';say(m);if(!SR&&fails<2){fails=1;fail('Escucha y repite.');}};
+  const btn=q('rec');
+  if(SR){btn.onclick=()=>{if(done)return;btn.classList.add('rec');btn.textContent='🎙️ Escuchando…';heard.textContent='';
+    listen(alts=>{btn.classList.remove('rec');btn.textContent='🎙️ Habla';heard.textContent='Te escuché: «'+alts[0]+'»';const r=o.check(alts);r.ok?pass():fail(r.msg||'Casi. Repite.');},
+      err=>{btn.classList.remove('rec');btn.textContent='🎙️ Habla';if(err==='not-allowed')ver.textContent='Permite el micrófono en el navegador.';else if(err!=='aborted')fail('No te escuché. Habla más fuerte.');});};}
+  else{heard.textContent='Grábate, escúchate y compara con el modelo.';btn.onclick=()=>recordToggle(btn,pl,()=>{q('self').style.display='flex';});
+    q('no').onclick=()=>{if(done)return;const m=typeof o.model==='function'?o.model():o.model;say(m);ver.textContent='Escucha y repite.';o.onFail&&o.onFail();};}
+}
+/* las etiquetas de la profesora no hacen falta */
+tagRow=function(){};
+
+/* ---- prueba de micro ---- */
+$('#testMic').onclick=()=>{const st=$('#micStatus');
+  if(!SR){st.textContent='Este navegador no reconoce la voz: podrás grabarte y escucharte (mejor en Chrome).';return;}
+  st.textContent='Di: «Hola, me llamo…»';listen(a=>st.textContent='✓ Funciona: «'+a[0]+'»',e=>st.textContent=e==='not-allowed'?'Micrófono bloqueado: pulsa el candado de la barra y permítelo.':'No te escuché. Prueba otra vez.');};
+$('#helpBtn').onclick=e=>{const on=document.body.classList.toggle('help');e.currentTarget.setAttribute('aria-pressed',on);};
+
+/* ---- instrucciones en cada pantalla ---- */
+const HOW={
+ 'Calentamiento':['Escribe tu nombre. Pulsa 🎙️ en cada pregunta y responde con una frase completa.','Type your name. Press 🎙️ for each question and answer with a full sentence.'],
+ 'La unidad 3 en cuatro bloques':['Mira los cuatro bloques de tu examen. Después, pulsa Siguiente.','These are the four parts of your exam. Then press Next.'],
+ 'Regla: gusta / gustan':['Pulsa «Otro plato» y lee las dos frases en voz alta. Cambia la persona con los botones.','Press «Otro plato» and read both sentences aloud. Change the person with the buttons.'],
+ 'El puente de las preguntas':['Mira la respuesta y ordena las piezas para hacer la pregunta. ¡Una pieza sobra! Luego dila en voz alta.','Look at the answer and build the question. One piece is a trick! Then say it aloud.'],
+ 'El plato de Nico':['Lee, di la frase correcta en voz alta y tócala.','Read, say the correct sentence aloud, then tap it.'],
+ '¿Quién es?':['Rondas de leer: lee y toca a la persona. Rondas de hablar: describe a la persona con 🎙️.','Reading rounds: read and tap the person. Speaking rounds: describe the person with 🎙️.'],
+ 'La carrera':['Junta las piezas y di la frase con 🎙️. Si está bien, Nico acelera.','Put the pieces together and say the sentence with 🎙️. If it is right, Nico speeds up.'],
+ 'Entrevista a Lucía':['Haz la pregunta con 🎙️. Lucía solo responde si está bien. Usa «Ver pregunta modelo» si te bloqueas.','Ask the question with 🎙️. Lucía only answers if it is right. Use the model if you get stuck.'],
+ 'Examen online: el globo':['Escribe cada palabra (con tildes y ñ) y pulsa Comprobar una vez.','Type each word (with accents and ñ) and press Comprobar once.'],
+ 'Relámpago con vidas':['Lee la pregunta y responde con 🎙️ (o haz la pregunta si dice PREGUNTA TÚ). Luego pulsa Siguiente.','Answer with 🎙️ (or ask the question if it says PREGUNTA TÚ). Then press Next.'],
+ 'Presentación escrita':['Escribe tu presentación. Sigue la lista de la derecha y pulsa Revisar.','Write your introduction. Follow the list on the right and press Revisar.'],
+ 'Cierre':['Descarga tu resumen y mándaselo a tu profesora.','Download your summary and send it to your teacher.']
+};
+slides.forEach(sl=>{const h=HOW[sl.dataset.name];const h1=sl.querySelector('h1');if(h&&h1){const d=document.createElement('div');d.className='howto';d.innerHTML=`👉 ${h[0]}<span class="l1">${h[1]}</span>`;h1.after(d);}});
+
+/* ---- 1 · calentamiento con micrófono ---- */
+const RECK=[['como'],['me gusta','me gustan'],['mi pelo es','tengo el pelo','pelo']];
+$('#recList').innerHTML=REC.map((r,i)=>`<li style="margin:6px 0">${r[0].replace(/^(Responde:|Pregúntame)/,m=>`<span class="${m.startsWith('R')?'a':'q'}">${m}</span>`)}<div id="rec${i}"></div></li>`).join('');
+REC.forEach((r,i)=>{const isQ=r[0].startsWith('Preg');
+  mic($('#rec'+i),{compact:true,model:r[2],check:isQ?sayCheck(r[2]):answerCheck(RECK[i]),
+    onPass:()=>{log(r[1],true,r[0],'',r[2]);react($('#nWarm'),'happy',1500,'¡Bien!');},
+    onFail:()=>{log(r[1],false,r[0],'',r[2]);react($('#nWarm'),'sad',1700,'Oh, no…');}});});
+
+/* ---- 6 · ¿quién es?: describir con micrófono ---- */
+['#qeOk','#qeNo','#qeShow'].forEach(id=>$(id).classList.add('tchr'));
+$('#qeTeacher').insertAdjacentHTML('beforeend','<button class="btn" id="qeShow2">Ver modelo</button><div id="qeMic" style="flex:1;min-width:260px"></div>');
+const _loadQe=loadQe;
+loadQe=function(){_loadQe();if(qeMode==='hablar'){$('#qeShow2').onclick=()=>{$('#qeModel').classList.add('on');say(describe(qeTarget));};
+  const p=qeTarget;const words=p.bald?['calvo',p.eyes]:[p.len,p.type,p.col==='pelirrojo'?'pelirroj':p.col,p.eyes];
+  mic($('#qeMic'),{model:()=>describe(qeTarget),check:alts=>{for(const a of alts){const h=norm(a);const t=typical(h);if(t)return{ok:false,msg:t};const hit=words.filter(w=>h.includes(norm(w))).length;if(hit>=Math.min(3,words.length))return{ok:true};}return{ok:false,msg:'Di el pelo y los ojos: «Tiene el pelo… Tiene los ojos…»'};},
+    onPass:()=>$('#qeOk').click(),onFail:()=>$('#qeNo').click()});}};
+$('#qeNext').onclick=()=>{qeRound++;loadQe();};
+loadQe();
+
+/* ---- 7 · carrera con micrófono ---- */
+['#rcOk','#rcNo'].forEach(id=>$(id).classList.add('tchr'));
+$('#rcShow').insertAdjacentHTML('afterend','<div id="rcMic" style="flex:1;min-width:280px"></div>');
+const _genRc=genRc;
+genRc=function(k){_genRc(k);mic($('#rcMic'),{hideModel:true,model:()=>rc.ans,check:a=>sayCheck(rc.ans)(a),onPass:()=>$('#rcOk').click(),onFail:()=>$('#rcNo').click()});};
+genRc();
+
+/* ---- 8 · entrevista con micrófono ---- */
+['#ivOk','#ivNo'].forEach(id=>$(id).classList.add('tchr'));
+$('#ivShow').insertAdjacentHTML('beforebegin','<div id="ivMic" style="flex-basis:100%"></div>');
+const _loadIv=loadIv;
+loadIv=function(){_loadIv();mic($('#ivMic'),{hideModel:true,model:()=>IV[ivI][2],check:a=>sayCheck(IV[ivI][2],.7)(a),onPass:()=>$('#ivOk').click(),onFail:()=>$('#ivNo').click()});};
+$('#ivNext').onclick=()=>{ivI=(ivI+1)%IV.length;loadIv();};
+loadIv();
+
+/* ---- 10 · relámpago con micrófono ---- */
+['#flOk','#flNo'].forEach(id=>$(id).classList.add('tchr'));
+$('#flShow').insertAdjacentHTML('beforebegin','<div id="flMic" style="flex-basis:100%"></div>');
+const FLK={'¿Cómo estás?':['estoy'],'¿Cómo te llamas?':['me llamo'],'¿Cuántos años tienes?':['tengo'],'¿Cómo es tu pelo?':['pelo'],'¿De qué color son tus ojos?':['ojos son','son'],
+ '¿Qué comes normalmente?':['como'],'¿Qué bebes cuando tienes sed?':['bebo'],'¿Qué preparas en casa?':['preparo'],'¿Qué te gusta?':['me gusta','me gustan'],'¿Qué no te gusta?':['no me gusta'],
+ '¿Qué le gusta a tu mamá?':['le gusta','le gustan'],'¿Qué cocina tu papá?':['cocina'],'¿Tienes hambre ahora?':['tengo hambre','no tengo hambre'],'¿Cómo se llama tu mejor amigo?':['se llama']};
+const _loadFl=loadFl;
+loadFl=function(){_loadFl();const q=flL[flI];if(!q){$('#flMic').innerHTML='';return;}
+  const chk=q[2]==='P'?sayCheck(q[4]):answerCheck(FLK[q[0]]||[q[4].split(' ')[0]],q[0]==='¿Cómo estás?'?2:3);
+  mic($('#flMic'),{hideModel:true,model:()=>flL[flI][4],check:chk,onPass:()=>$('#flOk').click(),onFail:()=>$('#flNo').click()});};
+$('#flNext').onclick=()=>{if(flI>=flL.length){startFl();return;}flI++;loadFl();};
+loadFl();
+
+go(0);
+</script>
+</body>
+</html>
